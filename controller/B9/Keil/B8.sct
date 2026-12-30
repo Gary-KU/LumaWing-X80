@@ -1,0 +1,9 @@
+LR_ROM 0x08000000 0x10000 {
+ ER_ROM 0x08000000 0x10000 {
+  *.o (RESET, +First)
+  .ANY (+RO)
+ }
+ RW_RAM 0x20000000 0x1C00 {
+  .ANY (+RW +ZI)
+ }
+}

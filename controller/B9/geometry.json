@@ -1,0 +1,84 @@
+{
+  "traces": 123,
+  "via_count": 54,
+  "simulated_gnd_areas_mm2": [
+    1487.31,
+    1552.51
+  ],
+  "open_nets": {},
+  "min_clearance": [
+    [
+      0.18194,
+      "UP",
+      "trace",
+      "3V3",
+      "trace"
+    ],
+    [
+      0.18194,
+      "UP",
+      "trace",
+      "3V3",
+      "trace"
+    ],
+    [
+      0.18517,
+      "AY",
+      "trace",
+      "NRST",
+      "R19.2"
+    ],
+    [
+      0.18575,
+      "AY",
+      "trace",
+      "VSW",
+      "J7.1"
+    ],
+    [
+      0.19,
+      "3V3",
+      "trace",
+      "UP",
+      "R11.2"
+    ],
+    [
+      0.19355,
+      "AX",
+      "trace",
+      "AY",
+      "trace"
+    ]
+  ],
+  "min_edge": [
+    [
+      0.325,
+      "3V3",
+      "J1.4"
+    ],
+    [
+      0.325,
+      "GND",
+      "J1.1"
+    ],
+    [
+      0.325,
+      "JOY_X",
+      "J1.3"
+    ],
+    [
+      0.325,
+      "JOY_Y",
+      "J1.2"
+    ],
+    [
+      0.605,
+      "",
+      "J6.3"
+    ]
+  ],
+  "clearance_violations": [],
+  "via_in_pad": [],
+  "sharp_turns": [],
+  "conditions": "Analytic geometry in mm, top view. GND approximation with solid pads, 0.20 gap, 0.30 pullback, 0.24 minimum neck. No native repour or DRC implied."
+}

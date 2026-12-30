@@ -1,0 +1,35 @@
+<!doctype html><html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>B9 贴片成本估算</title><style>
+body{margin:auto;max-width:1050px;padding:4vw;font:16px/1.6 "Microsoft YaHei",sans-serif;background:#f3f6f6;color:#173746}small, a{color:#00766b}label{font-size:14px}input{display:block;width:94%;font:600 19px/1.8 Arial;border:0;border-bottom:2px solid #45998c;color:#12568d;padding-left:6px}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(138px,1fr));gap:18px}section{margin:25px 0;background:#143341;padding:24px;color:white;border-radius:15px}strong{color:#88efc9}table{width:100%;background:white;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{padding:11px;border-bottom:1px solid #d9e3e5;text-align:right}th:first-child,td:first-child{text-align:left}tr.best{background:#cef1e3}span{display:block;height:7px;background:#639fa6;margin:6px 0 0 auto}p{font-size:14px}.box{overflow:auto}h1{margin:6px 0 18px}button{margin:5px 7px 14px 0;color:inherit;border-radius:7px;padding:7px 16px;border:0;background:#dce8eb;cursor:pointer}
+</style><small>X80　/　B9 腕控器　　工序比价</small><h1>多少台值得双面贴片？</h1>
+<p>按背面 J4 射频模块统一后焊，比较主板贴片加工和补焊人工。默认工时、时薪、料种数都可修改，不能当作工厂报价。试制时用秒表测完一台再替换工时。</p>
+<button onclick="setN(5)">5 台</button><button onclick="setN(20)">20 台</button><button onclick="setN(50)">50 台</button><button onclick="setN(100)">100 台</button>
+<main>
+<label>批量，台<input id="qty" type="number" min="1" max="300" value="5"></label>
+<label>经济型扩展料种<input id="ext" type="number" min="0" value="4"></label>
+<label>双面收费料种<input id="fees" type="number" min="0" value="23"></label>
+<label>手焊时薪，元<input id="hour" type="number" min="0" value="40"></label>
+<label>补焊正面，分钟<input id="top" type="number" min="0" step="any" value="12"></label>
+<label>补焊两面，分钟<input id="all" type="number" min="0" step="any" value="28"></label>
+<label>J4 后焊，分钟<input id="rf" type="number" min="0" step="any" value="3"></label>
+</main>
+<section id="tip"></section><div class="box"><table><thead><tr><th>工序方案</th><th>固定费／批</th><th>机贴含分摊／台</th><th>补焊／台</th><th>加工合计／台</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p>浅绿行是当前假设下加工费最低的一项。每台另外还需 3 只按键、线束、开关、外壳、整机装配与测试。未计 PCB、器件、包装、运费、拼板、X 光、治具、返修、税费和售后。Excel 中的物料分摊不能重复叠加到含料的 PCBA 报价上。</p>
+<h3>按 B9 焊盘核对工序</h3>
+<p>57 个位号共 162 个焊盘。以下方案均另计 J4 的 8 个半孔焊点人工，SW1–SW3 共 6 个通孔焊点暂不计费。U2、C11、C12 改贴正面。背面贴 25 件共 81 点，含 4 个 2P 卧贴座。正面贴 28 件共 67 点，含 J1 4P 和 J5 5P。机贴焊点按焊盘数试算，含插座固定脚。</p>
+<p>只贴 U1 的 21 点时，其余 52 件、127 点按 28 分钟补焊。背面机贴后正面按 12 分钟补焊。双面共贴 53 件、148 点。上述工时均不含 J4，另按 3 分钟计。J4 采用 CC2500-A1，主板背面直接焊接，伸出板边 5.65 mm。试制先确认节距和方向，要求代工厂核对拼板、托具及模块区钢网处理，避免后焊区先印锡膏。若交工厂机贴 J4，需另询价。</p>
+<h3>另购件参考，未加进表中</h3>
+<p>淘宝候选 <a href="https://item.taobao.com/item.htm?id=1008281524509">BX-SH1.0 卧贴座</a> 按 2P 四只 × ¥0.15，4P 一只 ¥0.21，5P 一只 ¥0.24，合计 ¥1.05。加 <a href="https://item.taobao.com/item.htm?id=710109299931&amp;skuId=5613731291523">CC2500-A1</a> ¥8.40，两项共 ¥9.45／台，不含运费。需核对国产座与图纸所用 JST 封装和插头配合。五条内部线束用于摇杆、电池、USB、开关、马达，另备一条可共用的 J5 调试线。模块无排线，线束另一端的加工与插接人工未计。</p>
+<p>加工试算假设为每点 ¥0.01，经济型每批 ¥50 加每种扩展料 ¥20，仅贴主控按 1 种计算。标准双面每面工程 ¥150、钢网 ¥50，另按每种料 ¥8。两种方案的料种附加费均暂按 ¥800 封顶。默认背面 4 种扩展料、双面 23 种收费料仅为估计。实际以代工厂报价为准。</p>
+<p>批量输入仅用于 1–300 台算术比较，实际受尺寸、拼板、材料、起订、库别和工艺条件限制。经济型须复核底面加工及 0.4 mm QFN 的工艺资格。<a href="https://www.jlc.com/portal/server_guide_26.html">嘉立创工艺规则</a> · <a href="https://pbt-pub.jlc.com/pbt/cms/586fcc60-31ea-4833-923b-68f3050267f7-file">费表原图</a> · <a href="https://www.jlc-smt.com/lcsc/detail/C3018717.html">主控料库</a></p>
+<script>
+const el=id=>document.getElementById(id),num=id=>el(id).value===''?NaN:Number(el(id).value),f=n=>'¥'+n.toFixed(2);
+function setN(n){el('qty').value=n;run()}
+function run(){
+let [n,e,k,h,t,b,r]=['qty','ext','fees','hour','top','all','rf'].map(num);
+if(![n,e,k,h,t,b,r].every(Number.isFinite)||!Number.isInteger(n)||n<1||n>300||!Number.isInteger(e)||!Number.isInteger(k)||Math.min(e,k,h,t,b,r)<0||b<t){el('tip').textContent='请填写全部参数。台数限 1–300 的整数，料种数为非负整数，时薪和工时不得为负，两面工时应不小于正面。';el('rows').innerHTML='';return}
+let q=[['仅贴主控',70,21,b],['背贴＋正面手焊',50+Math.min(20*e,800),81,t],['标准双面',400+Math.min(8*k,800),148,0]].map(([name,a,p,m])=>[name,a,a/n+p*.01,h*(m+r)/60,a/n+p*.01+h*(m+r)/60]);
+let lo=Math.min(...q.map(x=>x[4])),hi=Math.max(...q.map(x=>x[4]));
+el('rows').innerHTML=q.map(([name,a,p,m,v])=>'<tr class="'+(v==lo?'best':'')+'"><td>'+name+'</td><td>'+f(a)+'</td><td>'+f(p)+'</td><td>'+f(m)+'</td><td>'+f(v)+'<span style="width:'+v*100/hi+'%"></span></td></tr>').join('');
+let d=q[2][2]-q[1][2];el('tip').innerHTML='本批 '+n+' 台，最低估算为 <strong>'+q.find(x=>x[4]==lo)[0]+'　'+f(lo)+' / 台</strong><br>'+(h>0&&d>0?'正面手焊每台若超过 '+(d*60/h).toFixed(1)+' 分钟，标准双面会比背贴加补焊更省加工费。':'请比较下表中两种加工方式的合计。')}
+document.querySelectorAll('input').forEach(x=>x.oninput=run);run()
+</script></html>

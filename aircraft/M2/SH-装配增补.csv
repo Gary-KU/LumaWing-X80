@@ -1,0 +1,20 @@
+范围,采购方式,物料,厂商与规格,用量,单位,装配要求,核验依据
+机身（每架）,优先委托预制,J7 调试短线总成,JST SH 1.0 mm 5P 单头，32 AWG，每芯预留 40 mm，按路径分芯修剪,1,套,飞控端五线焊 J7，插头端按接点编号 1 至 5 同号接通。下列分料已计入总成，勿重复采购。,B13-215脚核对.csv J7.1 至 J7.5
+机身（每架）,总成分料,线端外壳,JST SHR-05V-S,1,只,五位单排。仅在短线末端使用，不直接焊到 J7。,https://www.jst-mfg.com/product/pdf/eng/eSH.pdf#page=2
+机身（每架）,总成分料,压接端子,JST SSH-003T-P0.2-H,5,只,每线一只。厂家适用 32 至 28 AWG，绝缘外径 0.4 至 0.8 mm。采购量另计试压损耗。,https://www.jst-mfg.com/product/pdf/eng/eSH.pdf#page=2
+机身（每架）,总成分料,多股软线（建议红色）,32 AWG，绝缘外径 0.4 至 0.8 mm，每芯预留 40 mm，按路径分芯修剪,1,根,J7.1 → SH.1，V3P0 → VTref，仅作电压参考，禁接供电输出。以导通为准，不凭线色。,B13-215脚核对.csv 及 https://www.jst-mfg.com/product/pdf/eng/eSH.pdf#page=2
+机身（每架）,总成分料,多股软线（建议蓝色）,32 AWG，绝缘外径 0.4 至 0.8 mm，每芯预留 40 mm，按路径分芯修剪,1,根,J7.2 → SH.2，SWDIO。以导通为准，不凭线色。,B13-215脚核对.csv 及 https://www.jst-mfg.com/product/pdf/eng/eSH.pdf#page=2
+机身（每架）,总成分料,多股软线（建议黄色）,32 AWG，绝缘外径 0.4 至 0.8 mm，每芯预留 40 mm，按路径分芯修剪,1,根,J7.3 → SH.3，SWCLK。以导通为准，不凭线色。,B13-215脚核对.csv 及 https://www.jst-mfg.com/product/pdf/eng/eSH.pdf#page=2
+机身（每架）,总成分料,多股软线（建议白色）,32 AWG，绝缘外径 0.4 至 0.8 mm，每芯预留 40 mm，按路径分芯修剪,1,根,J7.4 → SH.4，NRST。以导通为准，不凭线色。,B13-215脚核对.csv 及 https://www.jst-mfg.com/product/pdf/eng/eSH.pdf#page=2
+机身（每架）,总成分料,多股软线（建议黑色）,32 AWG，绝缘外径 0.4 至 0.8 mm，每芯预留 40 mm，按路径分芯修剪,1,根,J7.5 → SH.5，GND。以导通为准，不凭线色。,B13-215脚核对.csv 及 https://www.jst-mfg.com/product/pdf/eng/eSH.pdf#page=2
+地面（每套）,转接板分料,侧插贴片插座,JST SM05B-SRSS-TB,1,只,焊在配套转接板上。若已有兼容成品板，不重复采购。,https://www.jst-mfg.com/product/pdf/eng/eSH.pdf#page=3
+地面（每套）,另配或定制,SWD 转接板及调试器连接线,匹配实际调试器的 VTref、SWDIO、SWCLK、NRST、GND,1,套,交付前装好插座并逐脚通断、对地短路检查。成品板线序须与机身一致。,按实际调试器针序复核，未包含调试器本体
+机身光流（每架）,优先委托预制,光流短线总成,JST SH 1.0 mm 3P 单头，每芯预留 30 mm，按实配修剪,1,套,飞控端三线预焊，插头插入光流模块侧板座。以下三针总成分料勿重复采购。,B13-215脚核对.csv J9.1、J9.2、J6.2
+机身光流（每架）,三针总成分料,线端外壳,JST SHR-03V-S,1,只,不得与另一线壳直接对插。,https://www.jst-mfg.com/product/pdf/eng/eSH.pdf#page=2
+机身光流（每架）,三针总成分料,压接端子,JST SSH-003T-P0.2-H,3,只,每线一只。适用 32 至 28 AWG，绝缘外径 0.4 至 0.8 mm。,https://www.jst-mfg.com/product/pdf/eng/eSH.pdf#page=2
+机身光流（每架）,三针总成分料,多股软线（建议红色）,32 至 28 AWG，每芯预留 30 mm，按实配修剪，按模块耗流及压降定线径,1,根,J9.2 → SH.1 → 模块 VCC，开关后 VBAT，1S 满电 4.2 V,B13-215脚核对.csv 及 https://www.jst-mfg.com/product/pdf/eng/eSH.pdf#page=2
+机身光流（每架）,三针总成分料,多股软线（建议黑色）,32 至 28 AWG，每芯预留 30 mm，按实配修剪，按模块耗流及压降定线径,1,根,J6.2 ↔ SH.2 ↔ 模块 GND,B13-215脚核对.csv 及 https://www.jst-mfg.com/product/pdf/eng/eSH.pdf#page=2
+机身光流（每架）,三针总成分料,多股软线（建议绿色）,32 至 28 AWG，每芯预留 30 mm，按实配修剪，按模块耗流及压降定线径,1,根,模块 TX → SH.3 → J9.1（POS_RX），核实信号电平,B13-215脚核对.csv 及 https://www.jst-mfg.com/product/pdf/eng/eSH.pdf#page=2
+光流模块（每套）,模块配套,侧插贴片插座,JST SM03B-SRSS-TB,1,只,优先采用模块预装同型同线序插座。若已有则不重复采购。供电、地、模块 TX 依次为 1、2、3，通电前核实。,https://www.jst-mfg.com/product/pdf/eng/eSH.pdf#page=3
+光流模块（每套）,仅无配套插座时,光流三针小转接板,配焊 JST SM03B-SRSS-TB,1,块,与模块预接并做好绝缘固定，计入机载重量。不得混用地面五针调试板。,模块实物线序、尺寸和净空待确认
+

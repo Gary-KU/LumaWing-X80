@@ -1,0 +1,85 @@
+{
+  "input_file": "A1-M2-OneArm.3mf",
+  "sha256": "086c531ff201439c003fcbe3d46143ea034c1200cae0e175e08d521bb95cdeae",
+  "slicer": "BambuStudio 02.01.00.59",
+  "config": {
+    "printer_model": "Bambu Lab A1",
+    "nozzle_diameter": "0.4",
+    "filament_type": "PETG",
+    "filament_density": "1.27",
+    "curr_bed_type": "Textured PEI Plate",
+    "layer_height": "0.16",
+    "initial_layer_print_height": "0.2",
+    "wall_generator": "arachne",
+    "wall_loops": "3",
+    "sparse_infill_density": "15%",
+    "support_on_build_plate_only": "1",
+    "support_type": "normal(auto)",
+    "support_threshold_angle": "25",
+    "enable_support": "1",
+    "brim_type": "no_brim"
+  },
+  "time": "model printing time: 45m 53s; total estimated time: 52m 14s",
+  "header_g": 6.91,
+  "review": "Offline slice only. Does not certify fit or printability. Only positive motion extrusion inside labelled objects is counted for split weights.",
+  "parts_g": 4.9301,
+  "supports_g": 1.9097,
+  "items": [
+    {
+      "name": "04-Guard-01",
+      "id": 8,
+      "model_g": 1.3941,
+      "support_g": 0,
+      "layers": 47,
+      "max_z": 7.56
+    },
+    {
+      "name": "01-Mount-01",
+      "id": 12,
+      "model_g": 1.597,
+      "support_g": 0.4022,
+      "layers": 132,
+      "max_z": 21.16
+    },
+    {
+      "name": "02-Clip-short-01",
+      "id": 16,
+      "model_g": 0.0337,
+      "support_g": 0,
+      "layers": 7,
+      "max_z": 1.16
+    },
+    {
+      "name": "02-Clip-short-02",
+      "id": 20,
+      "model_g": 0.0337,
+      "support_g": 0,
+      "layers": 7,
+      "max_z": 1.16
+    },
+    {
+      "name": "03-Clip-long-01",
+      "id": 24,
+      "model_g": 0.0439,
+      "support_g": 0,
+      "layers": 7,
+      "max_z": 1.16
+    },
+    {
+      "name": "05-Tray-M2-01",
+      "id": 28,
+      "model_g": 1.346,
+      "support_g": 1.5075,
+      "layers": 40,
+      "max_z": 6.44
+    },
+    {
+      "name": "06-Flow-16-01",
+      "id": 32,
+      "model_g": 0.4816,
+      "support_g": 0,
+      "layers": 47,
+      "max_z": 7.56
+    }
+  ]
+}

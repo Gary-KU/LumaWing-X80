@@ -1,0 +1,666 @@
+{
+  "step": "WristB9.step",
+  "sha256": "8a628ca554d5a8d4652d3c150bfe0c12ced15a570cdc2853571f8a96c1611b26",
+  "notes": "STEP solid distances in mm. XY is a conservative lower bound from axis-aligned projected envelopes, exact for rectangular pads. A zero projected gap does not prove contact. Solder, cell swelling and assembly tolerances excluded.",
+  "positions": {
+    "U2": {
+      "side": "T",
+      "board_xy": [
+        27.75,
+        7.05
+      ],
+      "step_xmin_ymin_xmax_ymax_zmin_zmax": [
+        0.95,
+        9.0,
+        2.55,
+        11.9,
+        0.12,
+        1.36
+      ]
+    },
+    "C11": {
+      "side": "T",
+      "board_xy": [
+        24.65,
+        7.875
+      ],
+      "step_xmin_ymin_xmax_ymax_zmin_zmax": [
+        -1.775,
+        8.8,
+        -0.925,
+        10.45,
+        0.04,
+        1.04
+      ]
+    },
+    "C12": {
+      "side": "T",
+      "board_xy": [
+        30.65,
+        6.925
+      ],
+      "step_xmin_ymin_xmax_ymax_zmin_zmax": [
+        4.225,
+        9.75,
+        5.075,
+        11.4,
+        0.04,
+        1.04
+      ]
+    }
+  },
+  "checks": {
+    "U2 vs RF board": {
+      "nearest_3d": [
+        "U2",
+        "RF_CC2500"
+      ],
+      "gap_mm": 1.76,
+      "nearest_xy_envelopes": [
+        "U2",
+        "RF_CC2500"
+      ],
+      "xy_envelope_gap_mm": 0.0
+    },
+    "U2 vs RF terminals": {
+      "nearest_3d": [
+        "U2",
+        "RF_terminals"
+      ],
+      "gap_mm": 1.76045,
+      "nearest_xy_envelopes": [
+        "U2",
+        "RF_terminals"
+      ],
+      "xy_envelope_gap_mm": 0.0
+    },
+    "U2 vs J4 pads": {
+      "nearest_3d": [
+        "U2",
+        "pad:J4.8"
+      ],
+      "gap_mm": 1.72,
+      "nearest_xy_envelopes": [
+        "U2",
+        "pad:J4.8"
+      ],
+      "xy_envelope_gap_mm": 0.0
+    },
+    "U2 vs cell": {
+      "nearest_3d": [
+        "U2",
+        "Cell"
+      ],
+      "gap_mm": 5.60046,
+      "nearest_xy_envelopes": [
+        "U2",
+        "Cell"
+      ],
+      "xy_envelope_gap_mm": 0.45
+    },
+    "U2 vs tape": {
+      "nearest_3d": [
+        "U2",
+        "CellTape"
+      ],
+      "gap_mm": 5.53336,
+      "nearest_xy_envelopes": [
+        "U2",
+        "CellTape"
+      ],
+      "xy_envelope_gap_mm": 1.45
+    },
+    "U2 vs wires": {
+      "nearest_3d": [
+        "U2",
+        "J6_VSW"
+      ],
+      "gap_mm": 1.85824,
+      "nearest_xy_envelopes": [
+        "U2",
+        "J3_GND"
+      ],
+      "xy_envelope_gap_mm": 0.64617
+    },
+    "U2 vs SH housings": {
+      "nearest_3d": [
+        "U2",
+        "Socket_J6"
+      ],
+      "gap_mm": 2.32534,
+      "nearest_xy_envelopes": [
+        "U2",
+        "Socket_J6"
+      ],
+      "xy_envelope_gap_mm": 1.45586
+    },
+    "U2 vs power switch and leads": {
+      "nearest_3d": [
+        "U2",
+        "Power_unused"
+      ],
+      "gap_mm": 1.4278,
+      "nearest_xy_envelopes": [
+        "U2",
+        "SS12D00"
+      ],
+      "xy_envelope_gap_mm": 0.0
+    },
+    "U2 vs push buttons": {
+      "nearest_3d": [
+        "U2",
+        "Switches"
+      ],
+      "gap_mm": 7.45,
+      "nearest_xy_envelopes": [
+        "U2",
+        "Switches"
+      ],
+      "xy_envelope_gap_mm": 0.0
+    },
+    "U2 vs joystick": {
+      "nearest_3d": [
+        "U2",
+        "08_cradle"
+      ],
+      "gap_mm": 3.35414,
+      "nearest_xy_envelopes": [
+        "U2",
+        "08_cradle"
+      ],
+      "xy_envelope_gap_mm": 3.35
+    },
+    "U2 vs lid": {
+      "nearest_3d": [
+        "U2",
+        "02_lid"
+      ],
+      "gap_mm": 0.686,
+      "nearest_xy_envelopes": [
+        "U2",
+        "02_lid"
+      ],
+      "xy_envelope_gap_mm": 0.0
+    },
+    "U2 vs nearby bodies": {
+      "nearest_3d": [
+        "U2",
+        "C12"
+      ],
+      "gap_mm": 1.675,
+      "nearest_xy_envelopes": [
+        "U2",
+        "C12"
+      ],
+      "xy_envelope_gap_mm": 1.675
+    },
+    "C11 vs RF board": {
+      "nearest_3d": [
+        "C11",
+        "RF_CC2500"
+      ],
+      "gap_mm": 3.07458,
+      "nearest_xy_envelopes": [
+        "C11",
+        "RF_CC2500"
+      ],
+      "xy_envelope_gap_mm": 2.575
+    },
+    "C11 vs RF terminals": {
+      "nearest_3d": [
+        "C11",
+        "RF_terminals"
+      ],
+      "gap_mm": 3.89585,
+      "nearest_xy_envelopes": [
+        "C11",
+        "RF_terminals"
+      ],
+      "xy_envelope_gap_mm": 3.355
+    },
+    "C11 vs J4 pads": {
+      "nearest_3d": [
+        "C11",
+        "pad:J4.8"
+      ],
+      "gap_mm": 3.64034,
+      "nearest_xy_envelopes": [
+        "C11",
+        "pad:J4.8"
+      ],
+      "xy_envelope_gap_mm": 3.25
+    },
+    "C11 vs cell": {
+      "nearest_3d": [
+        "C11",
+        "Cell"
+      ],
+      "gap_mm": 5.36081,
+      "nearest_xy_envelopes": [
+        "C11",
+        "Cell"
+      ],
+      "xy_envelope_gap_mm": 0.0
+    },
+    "C11 vs tape": {
+      "nearest_3d": [
+        "C11",
+        "CellTape"
+      ],
+      "gap_mm": 5.26,
+      "nearest_xy_envelopes": [
+        "C11",
+        "CellTape"
+      ],
+      "xy_envelope_gap_mm": 0.0
+    },
+    "C11 vs wires": {
+      "nearest_3d": [
+        "C11",
+        "J6_VBAT"
+      ],
+      "gap_mm": 3.15905,
+      "nearest_xy_envelopes": [
+        "C11",
+        "J3_GND"
+      ],
+      "xy_envelope_gap_mm": 0.44617
+    },
+    "C11 vs SH housings": {
+      "nearest_3d": [
+        "C11",
+        "Socket_J6"
+      ],
+      "gap_mm": 2.60815,
+      "nearest_xy_envelopes": [
+        "C11",
+        "Socket_J6"
+      ],
+      "xy_envelope_gap_mm": 1.995
+    },
+    "C11 vs power switch and leads": {
+      "nearest_3d": [
+        "C11",
+        "Power_sleeves"
+      ],
+      "gap_mm": 3.0079,
+      "nearest_xy_envelopes": [
+        "C11",
+        "SW_12_retainer"
+      ],
+      "xy_envelope_gap_mm": 0.0
+    },
+    "C11 vs push buttons": {
+      "nearest_3d": [
+        "C11",
+        "Switches"
+      ],
+      "gap_mm": 10.925,
+      "nearest_xy_envelopes": [
+        "C11",
+        "Switches"
+      ],
+      "xy_envelope_gap_mm": 0.0
+    },
+    "C11 vs joystick": {
+      "nearest_3d": [
+        "C11",
+        "08_cradle"
+      ],
+      "gap_mm": 0.62914,
+      "nearest_xy_envelopes": [
+        "C11",
+        "08_cradle"
+      ],
+      "xy_envelope_gap_mm": 0.625
+    },
+    "C11 vs lid": {
+      "nearest_3d": [
+        "C11",
+        "02_lid"
+      ],
+      "gap_mm": 1.18676,
+      "nearest_xy_envelopes": [
+        "C11",
+        "02_lid"
+      ],
+      "xy_envelope_gap_mm": 0.0
+    },
+    "C11 vs nearby bodies": {
+      "nearest_3d": [
+        "C11",
+        "R1"
+      ],
+      "gap_mm": 1.475,
+      "nearest_xy_envelopes": [
+        "C11",
+        "Q2"
+      ],
+      "xy_envelope_gap_mm": 1.45645
+    },
+    "U2 vs C11": {
+      "nearest_3d": [
+        "U2",
+        "C11"
+      ],
+      "gap_mm": 1.875,
+      "nearest_xy_envelopes": [
+        "U2",
+        "C11"
+      ],
+      "xy_envelope_gap_mm": 1.875
+    },
+    "U2 pads vs C11 pads": {
+      "nearest_3d": [
+        "pad:U2.3",
+        "pad:C11.2"
+      ],
+      "gap_mm": 0.995,
+      "nearest_xy_envelopes": [
+        "pad:U2.3",
+        "pad:C11.2"
+      ],
+      "xy_envelope_gap_mm": 0.995
+    },
+    "C12 vs RF board": {
+      "nearest_3d": [
+        "C12",
+        "RF_CC2500"
+      ],
+      "gap_mm": 1.68,
+      "nearest_xy_envelopes": [
+        "C12",
+        "RF_CC2500"
+      ],
+      "xy_envelope_gap_mm": 0.0
+    },
+    "C12 vs RF terminals": {
+      "nearest_3d": [
+        "C12",
+        "RF_terminals"
+      ],
+      "gap_mm": 1.68,
+      "nearest_xy_envelopes": [
+        "C12",
+        "RF_terminals"
+      ],
+      "xy_envelope_gap_mm": 0.0
+    },
+    "C12 vs J4 pads": {
+      "nearest_3d": [
+        "C12",
+        "pad:J4.7"
+      ],
+      "gap_mm": 1.64,
+      "nearest_xy_envelopes": [
+        "C12",
+        "pad:J4.7"
+      ],
+      "xy_envelope_gap_mm": 0.0
+    },
+    "C12 vs cell": {
+      "nearest_3d": [
+        "C12",
+        "Cell"
+      ],
+      "gap_mm": 6.9794,
+      "nearest_xy_envelopes": [
+        "C12",
+        "Cell"
+      ],
+      "xy_envelope_gap_mm": 3.73338
+    },
+    "C12 vs tape": {
+      "nearest_3d": [
+        "C12",
+        "CellTape"
+      ],
+      "gap_mm": 7.09668,
+      "nearest_xy_envelopes": [
+        "C12",
+        "CellTape"
+      ],
+      "xy_envelope_gap_mm": 4.73329
+    },
+    "C12 vs wires": {
+      "nearest_3d": [
+        "C12",
+        "J3_GND"
+      ],
+      "gap_mm": 4.45475,
+      "nearest_xy_envelopes": [
+        "C12",
+        "J3_GND"
+      ],
+      "xy_envelope_gap_mm": 1.39617
+    },
+    "C12 vs SH housings": {
+      "nearest_3d": [
+        "C12",
+        "Socket_J6"
+      ],
+      "gap_mm": 5.06337,
+      "nearest_xy_envelopes": [
+        "C12",
+        "Socket_J6"
+      ],
+      "xy_envelope_gap_mm": 4.74159
+    },
+    "C12 vs power switch and leads": {
+      "nearest_3d": [
+        "C12",
+        "Power_unused"
+      ],
+      "gap_mm": 2.42647,
+      "nearest_xy_envelopes": [
+        "C12",
+        "SW_12_retainer"
+      ],
+      "xy_envelope_gap_mm": 0.0
+    },
+    "C12 vs push buttons": {
+      "nearest_3d": [
+        "C12",
+        "Switches"
+      ],
+      "gap_mm": 4.97283,
+      "nearest_xy_envelopes": [
+        "C12",
+        "Switches"
+      ],
+      "xy_envelope_gap_mm": 0.25
+    },
+    "C12 vs joystick": {
+      "nearest_3d": [
+        "C12",
+        "08_cradle"
+      ],
+      "gap_mm": 6.66543,
+      "nearest_xy_envelopes": [
+        "C12",
+        "08_cradle"
+      ],
+      "xy_envelope_gap_mm": 6.625
+    },
+    "C12 vs lid": {
+      "nearest_3d": [
+        "C12",
+        "02_lid"
+      ],
+      "gap_mm": 2.51103,
+      "nearest_xy_envelopes": [
+        "C12",
+        "02_lid"
+      ],
+      "xy_envelope_gap_mm": 0.0
+    },
+    "C12 vs nearby bodies": {
+      "nearest_3d": [
+        "C12",
+        "U2"
+      ],
+      "gap_mm": 1.675,
+      "nearest_xy_envelopes": [
+        "C12",
+        "U2"
+      ],
+      "xy_envelope_gap_mm": 1.675
+    },
+    "U2 vs C12": {
+      "nearest_3d": [
+        "U2",
+        "C12"
+      ],
+      "gap_mm": 1.675,
+      "nearest_xy_envelopes": [
+        "U2",
+        "C12"
+      ],
+      "xy_envelope_gap_mm": 1.675
+    },
+    "U2 pads vs C12 pads": {
+      "nearest_3d": [
+        "pad:U2.1",
+        "pad:C12.2"
+      ],
+      "gap_mm": 0.795,
+      "nearest_xy_envelopes": [
+        "pad:U2.1",
+        "pad:C12.2"
+      ],
+      "xy_envelope_gap_mm": 0.795
+    },
+    "pin:U2 vs RF board": {
+      "nearest_3d": [
+        "pin:U2.2",
+        "RF_CC2500"
+      ],
+      "gap_mm": 1.68,
+      "nearest_xy_envelopes": [
+        "pin:U2.2",
+        "RF_CC2500"
+      ],
+      "xy_envelope_gap_mm": 0.0
+    },
+    "pad:U2 vs RF board": {
+      "nearest_3d": [
+        "pad:U2.2",
+        "RF_CC2500"
+      ],
+      "gap_mm": 1.64,
+      "nearest_xy_envelopes": [
+        "pad:U2.2",
+        "RF_CC2500"
+      ],
+      "xy_envelope_gap_mm": 0.0
+    },
+    "pin:U2 vs RF terminals": {
+      "nearest_3d": [
+        "pin:U2.1",
+        "RF_terminals"
+      ],
+      "gap_mm": 1.71307,
+      "nearest_xy_envelopes": [
+        "pin:U2.2",
+        "RF_terminals"
+      ],
+      "xy_envelope_gap_mm": 0.0
+    },
+    "pad:U2 vs RF terminals": {
+      "nearest_3d": [
+        "pad:U2.1",
+        "RF_terminals"
+      ],
+      "gap_mm": 1.65895,
+      "nearest_xy_envelopes": [
+        "pad:U2.2",
+        "RF_terminals"
+      ],
+      "xy_envelope_gap_mm": 0.0
+    },
+    "pin:U2 vs J4 pads": {
+      "nearest_3d": [
+        "pin:U2.1",
+        "pad:J4.8"
+      ],
+      "gap_mm": 1.64,
+      "nearest_xy_envelopes": [
+        "pin:U2.1",
+        "pad:J4.8"
+      ],
+      "xy_envelope_gap_mm": 0.0
+    },
+    "pad:U2 vs J4 pads": {
+      "nearest_3d": [
+        "pad:U2.1",
+        "pad:J4.8"
+      ],
+      "gap_mm": 1.6,
+      "nearest_xy_envelopes": [
+        "pad:U2.1",
+        "pad:J4.8"
+      ],
+      "xy_envelope_gap_mm": 0.0
+    },
+    "pin:U2 vs wires": {
+      "nearest_3d": [
+        "pin:U2.3",
+        "J6_VSW"
+      ],
+      "gap_mm": 3.11103,
+      "nearest_xy_envelopes": [
+        "pin:U2.1",
+        "J3_GND"
+      ],
+      "xy_envelope_gap_mm": 0.83117
+    },
+    "pad:U2 vs wires": {
+      "nearest_3d": [
+        "pad:U2.3",
+        "J6_VSW"
+      ],
+      "gap_mm": 3.06467,
+      "nearest_xy_envelopes": [
+        "pad:U2.1",
+        "J3_GND"
+      ],
+      "xy_envelope_gap_mm": 0.74617
+    },
+    "pin:U2 vs power switch and leads": {
+      "nearest_3d": [
+        "pin:U2.2",
+        "Power_unused"
+      ],
+      "gap_mm": 2.40502,
+      "nearest_xy_envelopes": [
+        "pin:U2.2",
+        "SW_12_retainer"
+      ],
+      "xy_envelope_gap_mm": 0.0
+    },
+    "pad:U2 vs power switch and leads": {
+      "nearest_3d": [
+        "pad:U2.2",
+        "Power_unused"
+      ],
+      "gap_mm": 2.42128,
+      "nearest_xy_envelopes": [
+        "pad:U2.2",
+        "SS12D00"
+      ],
+      "xy_envelope_gap_mm": 0.0
+    },
+    "local pads vs J4 pads": {
+      "nearest_3d": [
+        "pad:U2.1",
+        "pad:J4.8"
+      ],
+      "gap_mm": 1.6,
+      "nearest_xy_envelopes": [
+        "pad:U2.1",
+        "pad:J4.8"
+      ],
+      "xy_envelope_gap_mm": 0.0
+    }
+  }
+}

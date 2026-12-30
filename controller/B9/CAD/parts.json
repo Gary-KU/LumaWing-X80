@@ -1,0 +1,604 @@
+[
+  {
+    "name": "M2x14_1",
+    "stl": "meshes/M2x14_1.stl",
+    "color": "#B4ADB0",
+    "dz": 41,
+    "print": false
+  },
+  {
+    "name": "M2x14_2",
+    "stl": "meshes/M2x14_2.stl",
+    "color": "#B4ADB0",
+    "dz": 41,
+    "print": false
+  },
+  {
+    "name": "M2x14_3",
+    "stl": "meshes/M2x14_3.stl",
+    "color": "#B4ADB0",
+    "dz": 41,
+    "print": false
+  },
+  {
+    "name": "M2x14_4",
+    "stl": "meshes/M2x14_4.stl",
+    "color": "#B4ADB0",
+    "dz": 41,
+    "print": false
+  },
+  {
+    "name": "RF_cushions",
+    "stl": "meshes/RF_cushions.stl",
+    "color": "#D8D2BE",
+    "dz": -29,
+    "print": false
+  },
+  {
+    "name": "ERM_tape",
+    "stl": "meshes/ERM_tape.stl",
+    "color": "#CEAA44",
+    "dz": -15,
+    "print": false
+  },
+  {
+    "name": "ERM_0830",
+    "stl": "meshes/ERM_0830.stl",
+    "color": "#B4ADB0",
+    "dz": -15,
+    "print": false
+  },
+  {
+    "name": "ERM_insulator",
+    "stl": "meshes/ERM_insulator.stl",
+    "color": "#434142",
+    "dz": -15,
+    "print": false
+  },
+  {
+    "name": "01_tray",
+    "stl": "meshes/01_tray.stl",
+    "color": "#554F49",
+    "dz": -29,
+    "print": true
+  },
+  {
+    "name": "03_bezel",
+    "stl": "meshes/03_bezel.stl",
+    "color": "#FE761B",
+    "dz": 32,
+    "print": true
+  },
+  {
+    "name": "pipe1",
+    "stl": "meshes/pipe1.stl",
+    "color": "#F1F5FF",
+    "dz": 14,
+    "print": true
+  },
+  {
+    "name": "pipe2",
+    "stl": "meshes/pipe2.stl",
+    "color": "#F1F5FF",
+    "dz": 14,
+    "print": false
+  },
+  {
+    "name": "pipe3",
+    "stl": "meshes/pipe3.stl",
+    "color": "#F1F5FF",
+    "dz": 14,
+    "print": false
+  },
+  {
+    "name": "pipe4",
+    "stl": "meshes/pipe4.stl",
+    "color": "#F1F5FF",
+    "dz": 14,
+    "print": false
+  },
+  {
+    "name": "Cap_1",
+    "stl": "meshes/Cap_1.stl",
+    "color": "#FAFAF4",
+    "dz": 20,
+    "print": false
+  },
+  {
+    "name": "04_up",
+    "stl": "meshes/04_up.stl",
+    "color": "#434142",
+    "dz": 14,
+    "print": true
+  },
+  {
+    "name": "Arrow0",
+    "stl": "meshes/Arrow0.stl",
+    "color": "#FE761B",
+    "dz": 26,
+    "print": false
+  },
+  {
+    "name": "Cap_2",
+    "stl": "meshes/Cap_2.stl",
+    "color": "#272526",
+    "dz": 20,
+    "print": false
+  },
+  {
+    "name": "05_down",
+    "stl": "meshes/05_down.stl",
+    "color": "#434142",
+    "dz": 14,
+    "print": true
+  },
+  {
+    "name": "Arrow1",
+    "stl": "meshes/Arrow1.stl",
+    "color": "#434142",
+    "dz": 26,
+    "print": false
+  },
+  {
+    "name": "Cap_3",
+    "stl": "meshes/Cap_3.stl",
+    "color": "#DB3329",
+    "dz": 20,
+    "print": false
+  },
+  {
+    "name": "06_stop",
+    "stl": "meshes/06_stop.stl",
+    "color": "#434142",
+    "dz": 14,
+    "print": true
+  },
+  {
+    "name": "Battery_icon",
+    "stl": "meshes/Battery_icon.stl",
+    "color": "#434142",
+    "dz": 26,
+    "print": false
+  },
+  {
+    "name": "SW_12_retainer",
+    "stl": "meshes/SW_12_retainer.stl",
+    "color": "#434142",
+    "dz": 32,
+    "print": true
+  },
+  {
+    "name": "SS12D00",
+    "stl": "meshes/SS12D00.stl",
+    "color": "#B4ADB0",
+    "dz": 24,
+    "print": false
+  },
+  {
+    "name": "Power_Slider",
+    "stl": "meshes/Power_Slider.stl",
+    "color": "#FE761B",
+    "dz": 24,
+    "print": false
+  },
+  {
+    "name": "Power_trial_sleeve",
+    "stl": "meshes/Power_trial_sleeve.stl",
+    "color": "#F99844",
+    "dz": 24,
+    "print": false
+  },
+  {
+    "name": "Power_lugs",
+    "stl": "meshes/Power_lugs.stl",
+    "color": "#B4ADB0",
+    "dz": 24,
+    "print": false
+  },
+  {
+    "name": "Power_sleeves",
+    "stl": "meshes/Power_sleeves.stl",
+    "color": "#272526",
+    "dz": 24,
+    "print": false
+  },
+  {
+    "name": "Power_unused",
+    "stl": "meshes/Power_unused.stl",
+    "color": "#272526",
+    "dz": 24,
+    "print": false
+  },
+  {
+    "name": "X80_mark",
+    "stl": "meshes/X80_mark.stl",
+    "color": "#434142",
+    "dz": 26,
+    "print": false
+  },
+  {
+    "name": "X80_lines",
+    "stl": "meshes/X80_lines.stl",
+    "color": "#FE761B",
+    "dz": 26,
+    "print": false
+  },
+  {
+    "name": "02_lid",
+    "stl": "meshes/02_lid.stl",
+    "color": "#EADFCF",
+    "dz": 26,
+    "print": true
+  },
+  {
+    "name": "07_guard",
+    "stl": "meshes/07_guard.stl",
+    "color": "#EADFCF",
+    "dz": 32,
+    "print": true
+  },
+  {
+    "name": "08_cradle",
+    "stl": "meshes/08_cradle.stl",
+    "color": "#434142",
+    "dz": 4,
+    "print": true
+  },
+  {
+    "name": "Slider",
+    "stl": "meshes/Slider.stl",
+    "color": "#272526",
+    "dz": 9,
+    "print": false
+  },
+  {
+    "name": "EarEnvelope",
+    "stl": "meshes/EarEnvelope.stl",
+    "color": "#272526",
+    "dz": 9,
+    "print": false
+  },
+  {
+    "name": "SlideDisc",
+    "stl": "meshes/SlideDisc.stl",
+    "color": "#434142",
+    "dz": 9,
+    "print": false
+  },
+  {
+    "name": "Thumb",
+    "stl": "meshes/Thumb.stl",
+    "color": "#272526",
+    "dz": 38,
+    "print": false
+  },
+  {
+    "name": "Thumb_trial_sleeve",
+    "stl": "meshes/Thumb_trial_sleeve.stl",
+    "color": "#4F5154",
+    "dz": 38,
+    "print": false
+  },
+  {
+    "name": "Carrier",
+    "stl": "meshes/Carrier.stl",
+    "color": "#126C5F",
+    "dz": 0,
+    "print": false
+  },
+  {
+    "name": "Pads",
+    "stl": "meshes/Pads.stl",
+    "color": "#D49D4F",
+    "dz": 0,
+    "print": false
+  },
+  {
+    "name": "Passives",
+    "stl": "meshes/Passives.stl",
+    "color": "#434142",
+    "dz": 0,
+    "print": false
+  },
+  {
+    "name": "Switches",
+    "stl": "meshes/Switches.stl",
+    "color": "#B4ADB0",
+    "dz": 0,
+    "print": false
+  },
+  {
+    "name": "Push",
+    "stl": "meshes/Push.stl",
+    "color": "#272526",
+    "dz": 0,
+    "print": false
+  },
+  {
+    "name": "Pins",
+    "stl": "meshes/Pins.stl",
+    "color": "#B4ADB0",
+    "dz": 0,
+    "print": false
+  },
+  {
+    "name": "Emitters",
+    "stl": "meshes/Emitters.stl",
+    "color": "#F1F5FF",
+    "dz": 0,
+    "print": false
+  },
+  {
+    "name": "IC_Bodies",
+    "stl": "meshes/IC_Bodies.stl",
+    "color": "#1F2429",
+    "dz": 0,
+    "print": false
+  },
+  {
+    "name": "IC_Leads",
+    "stl": "meshes/IC_Leads.stl",
+    "color": "#B4ADB0",
+    "dz": 0,
+    "print": false
+  },
+  {
+    "name": "USBC_Board",
+    "stl": "meshes/USBC_Board.stl",
+    "color": "#156256",
+    "dz": -10,
+    "print": false
+  },
+  {
+    "name": "USBC_Adhesive",
+    "stl": "meshes/USBC_Adhesive.stl",
+    "color": "#D2C196",
+    "dz": -10,
+    "print": false
+  },
+  {
+    "name": "USBC",
+    "stl": "meshes/USBC.stl",
+    "color": "#B4ADB0",
+    "dz": -10,
+    "print": false
+  },
+  {
+    "name": "USBC_CC",
+    "stl": "meshes/USBC_CC.stl",
+    "color": "#434142",
+    "dz": -10,
+    "print": false
+  },
+  {
+    "name": "USBC_Terminals",
+    "stl": "meshes/USBC_Terminals.stl",
+    "color": "#DBB65D",
+    "dz": -10,
+    "print": false
+  },
+  {
+    "name": "Cell",
+    "stl": "meshes/Cell.stl",
+    "color": "#BEBABA",
+    "dz": -13,
+    "print": false
+  },
+  {
+    "name": "Cell_fix",
+    "stl": "meshes/Cell_fix.stl",
+    "color": "#92B3C6",
+    "dz": -14,
+    "print": false
+  },
+  {
+    "name": "CellTape",
+    "stl": "meshes/CellTape.stl",
+    "color": "#D99528",
+    "dz": -13,
+    "print": false
+  },
+  {
+    "name": "Strap",
+    "stl": "meshes/Strap.stl",
+    "color": "#272526",
+    "dz": -29,
+    "print": false
+  },
+  {
+    "name": "Stitch",
+    "stl": "meshes/Stitch.stl",
+    "color": "#FE761B",
+    "dz": -29,
+    "print": false
+  },
+  {
+    "name": "RF_CC2500",
+    "stl": "meshes/RF_CC2500.stl",
+    "color": "#164B93",
+    "dz": -13,
+    "print": false
+  },
+  {
+    "name": "RF_chips",
+    "stl": "meshes/RF_chips.stl",
+    "color": "#272526",
+    "dz": -13,
+    "print": false
+  },
+  {
+    "name": "RF_terminals",
+    "stl": "meshes/RF_terminals.stl",
+    "color": "#F8B34B",
+    "dz": -13,
+    "print": false
+  },
+  {
+    "name": "RF_antenna_marker",
+    "stl": "meshes/RF_antenna_marker.stl",
+    "color": "#E6B44B",
+    "dz": -13,
+    "print": false
+  },
+  {
+    "name": "Socket_J1",
+    "stl": "meshes/Socket_J1.stl",
+    "color": "#EAE4D3",
+    "dz": 0,
+    "print": false
+  },
+  {
+    "name": "Plug_J1",
+    "stl": "meshes/Plug_J1.stl",
+    "color": "#FCF9EE",
+    "dz": 4,
+    "print": false
+  },
+  {
+    "name": "Socket_J2",
+    "stl": "meshes/Socket_J2.stl",
+    "color": "#EAE4D3",
+    "dz": 0,
+    "print": false
+  },
+  {
+    "name": "Plug_J2",
+    "stl": "meshes/Plug_J2.stl",
+    "color": "#FCF9EE",
+    "dz": -4,
+    "print": false
+  },
+  {
+    "name": "Socket_J3",
+    "stl": "meshes/Socket_J3.stl",
+    "color": "#EAE4D3",
+    "dz": 0,
+    "print": false
+  },
+  {
+    "name": "Plug_J3",
+    "stl": "meshes/Plug_J3.stl",
+    "color": "#FCF9EE",
+    "dz": -4,
+    "print": false
+  },
+  {
+    "name": "Socket_J6",
+    "stl": "meshes/Socket_J6.stl",
+    "color": "#EAE4D3",
+    "dz": 0,
+    "print": false
+  },
+  {
+    "name": "Plug_J6",
+    "stl": "meshes/Plug_J6.stl",
+    "color": "#FCF9EE",
+    "dz": -4,
+    "print": false
+  },
+  {
+    "name": "Socket_J5",
+    "stl": "meshes/Socket_J5.stl",
+    "color": "#EAE4D3",
+    "dz": 0,
+    "print": false
+  },
+  {
+    "name": "Socket_J7",
+    "stl": "meshes/Socket_J7.stl",
+    "color": "#EAE4D3",
+    "dz": 0,
+    "print": false
+  },
+  {
+    "name": "Plug_J7",
+    "stl": "meshes/Plug_J7.stl",
+    "color": "#FCF9EE",
+    "dz": -4,
+    "print": false
+  },
+  {
+    "name": "J1_GND",
+    "stl": "meshes/J1_GND.stl",
+    "color": "#272526",
+    "dz": 0,
+    "print": false
+  },
+  {
+    "name": "J1_JOY_Y",
+    "stl": "meshes/J1_JOY_Y.stl",
+    "color": "#23808A",
+    "dz": 0,
+    "print": false
+  },
+  {
+    "name": "J1_JOY_X",
+    "stl": "meshes/J1_JOY_X.stl",
+    "color": "#FE761B",
+    "dz": 0,
+    "print": false
+  },
+  {
+    "name": "J1_3V3",
+    "stl": "meshes/J1_3V3.stl",
+    "color": "#DA4833",
+    "dz": 0,
+    "print": false
+  },
+  {
+    "name": "J2_GND",
+    "stl": "meshes/J2_GND.stl",
+    "color": "#272526",
+    "dz": 0,
+    "print": false
+  },
+  {
+    "name": "J2_VBAT",
+    "stl": "meshes/J2_VBAT.stl",
+    "color": "#DA4833",
+    "dz": 0,
+    "print": false
+  },
+  {
+    "name": "J3_GND",
+    "stl": "meshes/J3_GND.stl",
+    "color": "#272526",
+    "dz": 0,
+    "print": false
+  },
+  {
+    "name": "J3_VBUS",
+    "stl": "meshes/J3_VBUS.stl",
+    "color": "#DA4833",
+    "dz": 0,
+    "print": false
+  },
+  {
+    "name": "J6_VBAT",
+    "stl": "meshes/J6_VBAT.stl",
+    "color": "#DA4833",
+    "dz": 0,
+    "print": false
+  },
+  {
+    "name": "J6_VSW",
+    "stl": "meshes/J6_VSW.stl",
+    "color": "#FE761B",
+    "dz": 0,
+    "print": false
+  },
+  {
+    "name": "J7_VSW",
+    "stl": "meshes/J7_VSW.stl",
+    "color": "#DA4833",
+    "dz": 0,
+    "print": false
+  },
+  {
+    "name": "J7_VIB_N",
+    "stl": "meshes/J7_VIB_N.stl",
+    "color": "#272526",
+    "dz": 0,
+    "print": false
+  }
+]

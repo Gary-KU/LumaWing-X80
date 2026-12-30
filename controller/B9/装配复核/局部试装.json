@@ -1,0 +1,86 @@
+{
+  "USBC_slide_z0": [
+    0.4,
+    0
+  ],
+  "USBC_slide_z0.38": [
+    0.3398,
+    0
+  ],
+  "USBC_settle": [
+    0.3398,
+    0
+  ],
+  "USBC_Board_slide_z0": [
+    0.25,
+    0
+  ],
+  "USBC_Board_slide_z0.38": [
+    0.4,
+    0
+  ],
+  "USBC_Board_settle": [
+    0.25,
+    0
+  ],
+  "USBC_Terminals_slide_z0": [
+    0.625,
+    0
+  ],
+  "USBC_Terminals_slide_z0.38": [
+    0.6257,
+    0
+  ],
+  "USBC_Terminals_settle": [
+    0.625,
+    0
+  ],
+  "USBC_CC_slide_z0": [
+    0.5,
+    0
+  ],
+  "USBC_CC_slide_z0.38": [
+    0.88,
+    0
+  ],
+  "USBC_CC_settle": [
+    1.08,
+    0
+  ],
+  "J3_thread_plug": [
+    1.085,
+    0
+  ],
+  "J5_extra_tool_9x3.1_tray": [
+    0.3,
+    0
+  ],
+  "J5_extra_tool_9x3.1_lid": [
+    1.05,
+    0
+  ],
+  "south_flange0": [
+    0.7,
+    0
+  ],
+  "south_flange-0.38": [
+    0.32,
+    0
+  ],
+  "ear(-0.45, -0.45)": [
+    0.55,
+    0
+  ],
+  "ear(-0.45, 0.45)": [
+    0.55,
+    0
+  ],
+  "ear(0.45, -0.45)": [
+    0.28,
+    0
+  ],
+  "ear(0.45, 0.45)": [
+    0.3769,
+    0
+  ]
+}

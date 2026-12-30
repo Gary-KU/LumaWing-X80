@@ -1,0 +1,326 @@
+{
+  "assemblies": 86,
+  "tests": {
+    "04_up_0.12": {
+      "02_lid": 0.0,
+      "Switches": 0.0,
+      "07_guard": 0.0,
+      "SW_12_retainer": 0.0,
+      "SS12D00": 0.0,
+      "Passives": 0.0
+    },
+    "04_up_0.27": {
+      "02_lid": 0.0,
+      "Switches": 0.0,
+      "07_guard": 0.0,
+      "SW_12_retainer": 0.0,
+      "SS12D00": 0.0,
+      "Passives": 0.0
+    },
+    "04_up_0.37": {
+      "02_lid": 0.0,
+      "Switches": 0.0,
+      "07_guard": 0.0,
+      "SW_12_retainer": 0.0,
+      "SS12D00": 0.0,
+      "Passives": 0.0
+    },
+    "04_up_0.47": {
+      "02_lid": 0.0,
+      "Switches": 0.0,
+      "07_guard": 0.0,
+      "SW_12_retainer": 0.0,
+      "SS12D00": 0.0,
+      "Passives": 0.0
+    },
+    "05_down_0.12": {
+      "02_lid": 0.0,
+      "Switches": 0.0,
+      "07_guard": 0.0,
+      "SW_12_retainer": 0.0,
+      "SS12D00": 0.0,
+      "Passives": 0.0
+    },
+    "05_down_0.27": {
+      "02_lid": 0.0,
+      "Switches": 0.0,
+      "07_guard": 0.0,
+      "SW_12_retainer": 0.0,
+      "SS12D00": 0.0,
+      "Passives": 0.0
+    },
+    "05_down_0.37": {
+      "02_lid": 0.0,
+      "Switches": 0.0,
+      "07_guard": 0.0,
+      "SW_12_retainer": 0.0,
+      "SS12D00": 0.0,
+      "Passives": 0.0
+    },
+    "05_down_0.47": {
+      "02_lid": 0.0,
+      "Switches": 0.0,
+      "07_guard": 0.0,
+      "SW_12_retainer": 0.0,
+      "SS12D00": 0.0,
+      "Passives": 0.0
+    },
+    "06_stop_0.12": {
+      "02_lid": 0.0,
+      "Switches": 0.0,
+      "07_guard": 0.0,
+      "SW_12_retainer": 0.0,
+      "SS12D00": 0.0,
+      "Passives": 0.0
+    },
+    "06_stop_0.27": {
+      "02_lid": 0.0,
+      "Switches": 0.0,
+      "07_guard": 0.0,
+      "SW_12_retainer": 0.0,
+      "SS12D00": 0.0,
+      "Passives": 0.0
+    },
+    "06_stop_0.37": {
+      "02_lid": 0.0,
+      "Switches": 0.0,
+      "07_guard": 0.0,
+      "SW_12_retainer": 0.0,
+      "SS12D00": 0.0,
+      "Passives": 0.0
+    },
+    "06_stop_0.47": {
+      "02_lid": 0.0,
+      "Switches": 0.0,
+      "07_guard": 0.0,
+      "SW_12_retainer": 0.0,
+      "SS12D00": 0.0,
+      "Passives": 0.0
+    },
+    "slider_0": {
+      "02_lid": 0.0,
+      "SW_12_retainer": 0.0
+    },
+    "slider_1": {
+      "02_lid": 0.0,
+      "SW_12_retainer": 0.0
+    },
+    "slider_2": {
+      "02_lid": 0.0,
+      "SW_12_retainer": 0.0
+    },
+    "slider_3": {
+      "02_lid": 0.0,
+      "SW_12_retainer": 0.0
+    },
+    "slider_4": {
+      "02_lid": 0.0,
+      "SW_12_retainer": 0.0
+    },
+    "slider_5": {
+      "02_lid": 0.0,
+      "SW_12_retainer": 0.0
+    },
+    "slider_6": {
+      "02_lid": 0.0,
+      "SW_12_retainer": 0.0
+    },
+    "slider_7": {
+      "02_lid": 0.0,
+      "SW_12_retainer": 0.0
+    },
+    "slider_8": {
+      "02_lid": 0.0,
+      "SW_12_retainer": 0.0
+    },
+    "slider_9": {
+      "02_lid": 0.0,
+      "SW_12_retainer": 0.0
+    },
+    "slider_10": {
+      "02_lid": 0.0,
+      "SW_12_retainer": 0.0
+    },
+    "slider_11": {
+      "02_lid": 0.0,
+      "SW_12_retainer": 0.0
+    },
+    "driver_1": {
+      "02_lid": 0.0,
+      "Power_Slider": 0.0,
+      "SW_12_retainer": 0.0,
+      "03_bezel": 0.0,
+      "07_guard": 0.0,
+      "04_up": 0.0,
+      "05_down": 0.0,
+      "06_stop": 0.0,
+      "Thumb": 0.0,
+      "Cap_1": 0.0,
+      "Cap_2": 0.0,
+      "Cap_3": 0.0,
+      "Power_trial_sleeve": 0.0,
+      "Thumb_trial_sleeve": 0.0
+    },
+    "driver_2": {
+      "02_lid": 0.0,
+      "Power_Slider": 0.0,
+      "SW_12_retainer": 0.0,
+      "03_bezel": 0.0,
+      "07_guard": 0.0,
+      "04_up": 0.0,
+      "05_down": 0.0,
+      "06_stop": 0.0,
+      "Thumb": 0.0,
+      "Cap_1": 0.0,
+      "Cap_2": 0.0,
+      "Cap_3": 0.0,
+      "Power_trial_sleeve": 0.0,
+      "Thumb_trial_sleeve": 0.0
+    },
+    "driver_3": {
+      "02_lid": 0.0,
+      "Power_Slider": 0.0,
+      "SW_12_retainer": 0.0,
+      "03_bezel": 0.0,
+      "07_guard": 0.0,
+      "04_up": 0.0,
+      "05_down": 0.0,
+      "06_stop": 0.0,
+      "Thumb": 0.0,
+      "Cap_1": 0.0,
+      "Cap_2": 0.0,
+      "Cap_3": 0.0,
+      "Power_trial_sleeve": 0.0,
+      "Thumb_trial_sleeve": 0.0
+    },
+    "driver_4": {
+      "02_lid": 0.0,
+      "Power_Slider": 0.0,
+      "SW_12_retainer": 0.0,
+      "03_bezel": 0.0,
+      "07_guard": 0.0,
+      "04_up": 0.0,
+      "05_down": 0.0,
+      "06_stop": 0.0,
+      "Thumb": 0.0,
+      "Cap_1": 0.0,
+      "Cap_2": 0.0,
+      "Cap_3": 0.0,
+      "Power_trial_sleeve": 0.0,
+      "Thumb_trial_sleeve": 0.0
+    },
+    "swd_access": {
+      "01_tray": 0.0,
+      "02_lid": 0.0,
+      "USBC": 0.0
+    },
+    "antenna_zone": {
+      "M2x14_1": 0.0,
+      "M2x14_2": 0.0,
+      "M2x14_3": 0.0,
+      "M2x14_4": 0.0,
+      "ERM_tape": 0.0,
+      "ERM_0830": 0.0,
+      "ERM_insulator": 0.0,
+      "01_tray": 0.0,
+      "03_bezel": 0.0,
+      "pipe1": 0.0,
+      "pipe2": 0.0,
+      "pipe3": 0.0,
+      "pipe4": 0.0,
+      "Cap_1": 0.0,
+      "04_up": 0.0,
+      "Arrow0": 0.0,
+      "Cap_2": 0.0,
+      "05_down": 0.0,
+      "Arrow1": 0.0,
+      "Cap_3": 0.0,
+      "06_stop": 0.0,
+      "Battery_icon": 0.0,
+      "SW_12_retainer": 0.0,
+      "SS12D00": 0.0,
+      "Power_Slider": 0.0,
+      "Power_trial_sleeve": 0.0,
+      "Power_lugs": 0.0,
+      "Power_sleeves": 0.0,
+      "Power_unused": 0.0,
+      "X80_mark": 0.0,
+      "X80_lines": 0.0,
+      "02_lid": 0.0,
+      "07_guard": 0.0,
+      "08_cradle": 0.0,
+      "Slider": 0.0,
+      "EarEnvelope": 0.0,
+      "SlideDisc": 0.0,
+      "Thumb": 0.0,
+      "Thumb_trial_sleeve": 0.0,
+      "Carrier": 0.0,
+      "Pads": 0.0,
+      "Passives": 0.0,
+      "Switches": 0.0,
+      "Push": 0.0,
+      "Pins": 0.0,
+      "Emitters": 0.0,
+      "IC_Bodies": 0.0,
+      "IC_Leads": 0.0,
+      "USBC_Board": 0.0,
+      "USBC_Adhesive": 0.0,
+      "USBC": 0.0,
+      "USBC_CC": 0.0,
+      "USBC_Terminals": 0.0,
+      "Cell": 0.0,
+      "Cell_fix": 0.0,
+      "CellTape": 0.0,
+      "Strap": 0.0,
+      "Stitch": 0.0,
+      "Socket_J1": 0.0,
+      "Plug_J1": 0.0,
+      "Socket_J2": 0.0,
+      "Plug_J2": 0.0,
+      "Socket_J3": 0.0,
+      "Plug_J3": 0.0,
+      "Socket_J6": 0.0,
+      "Plug_J6": 0.0,
+      "Socket_J5": 0.0,
+      "Socket_J7": 0.0,
+      "Plug_J7": 0.0,
+      "J1_GND": 0.0,
+      "J1_JOY_Y": 0.0,
+      "J1_JOY_X": 0.0,
+      "J1_3V3": 0.0,
+      "J2_GND": 0.0,
+      "J2_VBAT": 0.0,
+      "J3_GND": 0.0,
+      "J3_VBUS": 0.0,
+      "J6_VBAT": 0.0,
+      "J6_VSW": 0.0,
+      "J7_VSW": 0.0,
+      "J7_VIB_N": 0.0
+    }
+  },
+  "sh_path_mm": {
+    "J1_GND": 10.594,
+    "J1_JOY_Y": 10.594,
+    "J1_JOY_X": 10.594,
+    "J1_3V3": 10.594,
+    "J2_GND": 7.843,
+    "J2_VBAT": 7.843,
+    "J3_GND": 34.013,
+    "J3_VBUS": 35.19,
+    "J6_VBAT": 14.06,
+    "J6_VSW": 14.554,
+    "J7_VSW": 10.813,
+    "J7_VIB_N": 11.448
+  },
+  "slider_offset_y_mm": -0.4,
+  "J1_slider_gap_mm": 0.725,
+  "RF_antenna_projection_to_tray_mm": 1.676,
+  "RF_mount": "J4 direct solder, no harness",
+  "RF_overhang_mm": 5.65,
+  "RF_overlap_mm": 14.85,
+  "RF_carrier_extension_mm": 7.5,
+  "RF_antenna_in_plane_margin_mm": 0.45,
+  "RF_carrier_to_antenna_mm": 0.45,
+  "RF_IC_to_board_parts_mm": 1.68,
+  "RF_shell_clearance_mm": 0.45
+}

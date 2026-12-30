@@ -1,0 +1,120 @@
+{
+  "units": "mm unless specified",
+  "B13_sha256": "4b19ac77ac17a350889157c26e4777a996245de18de18f61785e6cc05f888af9",
+  "GLB_sha256": "d36ab9186c3cc06fb3cef049830ea8e14e0d567fad4af55532f7cd7478af131a",
+  "external_intersections_mm3": {
+    "Cell / Leads": 0.1709,
+    "Cell / Leads_1": 0.1709,
+    "Mount 1 / Motor 1_1": 1.42951,
+    "Mount 2 / Motor 2_1": 1.42951,
+    "Mount 3 / Motor 3_1": 1.42951,
+    "Mount 4 / Motor 4_1": 1.42951
+  },
+  "method": "Rigid closed solids by group. Contacts at terminations and deliberate elastic interference listed separately. Excludes cosmetic tracks, prop meshes (tested as sweep), same-group internal details. Wires closed at ends for testing. SWD shell simplified.",
+  "guard": [
+    {
+      "arm": "1",
+      "insertion_step": 0.1,
+      "deg_step": 1,
+      "poses": 87,
+      "wrong_angle_control_mm3": 8.3676,
+      "max_overlap_mm3": 0.0,
+      "prop_radius": 27.50704,
+      "gauge_D57_z14_5_to19_5": {
+        "Mount 1": 0.9,
+        "Nuts": 0.8,
+        "Guard 1": 1.1
+      },
+      "wire_to_ground": 1.70587,
+      "wire_to_mount": 0.34005,
+      "wire_to_clip": 1.85021,
+      "wire_to_wire": 0.1278
+    },
+    {
+      "arm": "2",
+      "insertion_step": 0.1,
+      "deg_step": 1,
+      "poses": 87,
+      "wrong_angle_control_mm3": 8.3676,
+      "max_overlap_mm3": 0.0,
+      "prop_radius": 27.50705,
+      "gauge_D57_z14_5_to19_5": {
+        "Mount 2": 0.9,
+        "Nuts": 0.8,
+        "Guard 2": 1.1
+      },
+      "wire_to_ground": 1.70587,
+      "wire_to_mount": 0.34005,
+      "wire_to_clip": 1.85021,
+      "wire_to_wire": 0.1278
+    },
+    {
+      "arm": "3",
+      "insertion_step": 0.1,
+      "deg_step": 1,
+      "poses": 87,
+      "wrong_angle_control_mm3": 8.3676,
+      "max_overlap_mm3": 0.0,
+      "prop_radius": 27.50704,
+      "gauge_D57_z14_5_to19_5": {
+        "Mount 3": 0.9,
+        "Nuts": 0.8,
+        "Guard 3": 1.1
+      },
+      "wire_to_ground": 1.70587,
+      "wire_to_mount": 0.34005,
+      "wire_to_clip": 1.85021,
+      "wire_to_wire": 0.1278
+    },
+    {
+      "arm": "4",
+      "insertion_step": 0.1,
+      "deg_step": 1,
+      "poses": 87,
+      "wrong_angle_control_mm3": 8.3676,
+      "max_overlap_mm3": 0.0,
+      "prop_radius": 27.50704,
+      "gauge_D57_z14_5_to19_5": {
+        "Mount 4": 0.9,
+        "Nuts": 0.8,
+        "Guard 4": 1.1
+      },
+      "wire_to_ground": 1.70587,
+      "wire_to_mount": 0.34005,
+      "wire_to_clip": 1.85021,
+      "wire_to_wire": 0.1278
+    }
+  ],
+  "fit": {
+    "battery_vertical_after_releasing_straps": 0.39,
+    "keeper_battery_strap": 2.35,
+    "keeper_battery_sweep": 3.95,
+    "SWD_wire_to_tray": 1.08522,
+    "Flow_plug_to_adapter": 0.15232,
+    "flow_lens_ground": 2.25,
+    "flow_rail_ground": 0.5,
+    "rx_skid": 1.0,
+    "rx_SW1": 1.75
+  },
+  "wire_lengths_mm": {
+    "SWD5rd": 19.538,
+    "SWD5bl": 23.078,
+    "SWD5yl": 26.874,
+    "SWD5wh": 30.765,
+    "SWD5bk": 34.706,
+    "FLOW3rd": 19.226,
+    "FLOW3bk": 21.928,
+    "FLOW3gn": 24.014,
+    "SOCKET3rd": 7.129,
+    "SOCKET3bk": 6.247,
+    "SOCKET3gn": 5.573,
+    "Wires 1warm": 31.62,
+    "Wires 1coal": 31.62,
+    "Wires 2warm": 31.62,
+    "Wires 2coal": 31.62,
+    "Wires 3warm": 31.62,
+    "Wires 3coal": 31.62,
+    "Wires 4warm": 31.62,
+    "Wires 4coal": 31.62
+  }
+}

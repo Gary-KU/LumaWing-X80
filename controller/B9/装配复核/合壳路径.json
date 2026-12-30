@@ -1,0 +1,278 @@
+{
+  "sets": {
+    "lid": [
+      "03_bezel",
+      "pipe1",
+      "pipe2",
+      "pipe3",
+      "pipe4",
+      "Cap_1",
+      "04_up",
+      "Arrow0",
+      "Cap_2",
+      "05_down",
+      "Arrow1",
+      "Cap_3",
+      "06_stop",
+      "Battery_icon",
+      "SW_12_retainer",
+      "SS12D00",
+      "Power_Slider",
+      "Power_trial_sleeve",
+      "Power_lugs",
+      "Power_sleeves",
+      "Power_unused",
+      "X80_mark",
+      "X80_lines",
+      "02_lid",
+      "07_guard"
+    ],
+    "main": [
+      "08_cradle",
+      "Slider",
+      "EarEnvelope",
+      "SlideDisc",
+      "Thumb",
+      "Thumb_trial_sleeve",
+      "Carrier",
+      "Pads",
+      "Passives",
+      "Switches",
+      "Push",
+      "Pins",
+      "Emitters",
+      "IC_Bodies",
+      "IC_Leads",
+      "RF_CC2500",
+      "RF_chips",
+      "RF_terminals",
+      "RF_antenna_marker",
+      "Socket_J1",
+      "Plug_J1",
+      "Socket_J2",
+      "Plug_J2",
+      "Socket_J3",
+      "Plug_J3",
+      "Socket_J6",
+      "Plug_J6",
+      "Socket_J5",
+      "Socket_J7",
+      "Plug_J7",
+      "J1_GND",
+      "J1_JOY_Y",
+      "J1_JOY_X",
+      "J1_3V3",
+      "J2_GND",
+      "J2_VBAT",
+      "J6_VBAT",
+      "J6_VSW",
+      "Cell",
+      "CellTape"
+    ],
+    "lower": [
+      "RF_cushions",
+      "ERM_tape",
+      "ERM_0830",
+      "ERM_insulator",
+      "01_tray",
+      "USBC_Board",
+      "USBC_Adhesive",
+      "USBC",
+      "USBC_CC",
+      "USBC_Terminals",
+      "Cell_fix"
+    ]
+  },
+  "runs": {
+    "0.1": {
+      "main→lower": {
+        "minZ": 0.0,
+        "min_at": [
+          -22.1617,
+          -16.073
+        ],
+        "parts": [
+          "Carrier",
+          "01_tray"
+        ],
+        "negative_pairs": {}
+      },
+      "lid→main": {
+        "minZ": 0.0,
+        "min_at": [
+          -2.4617,
+          13.927
+        ],
+        "parts": [
+          "Power_sleeves",
+          "J6_VBAT"
+        ],
+        "negative_pairs": {}
+      },
+      "lid→lower": {
+        "minZ": 0.0,
+        "min_at": [
+          -22.8617,
+          -19.673
+        ],
+        "parts": [
+          "02_lid",
+          "01_tray"
+        ],
+        "negative_pairs": {}
+      },
+      "J3+J7 wires/inner": {
+        "minZ": 0.00144,
+        "min_at": [
+          20.0383,
+          2.527
+        ],
+        "parts": [
+          "J3_GND",
+          "USBC_Terminals"
+        ],
+        "negative_pairs": {}
+      },
+      "inner/J3+J7 wires": {
+        "minZ": -6.44853,
+        "min_at": [
+          -9.3617,
+          1.027
+        ],
+        "parts": [
+          "Cell",
+          "J3_VBUS"
+        ],
+        "negative_pairs": {
+          "Cell/J3_GND": [
+            -6.4485,
+            6.64
+          ],
+          "Cell/J3_VBUS": [
+            -6.4485,
+            6.34
+          ]
+        }
+      },
+      "PCB+attached over J3+J7": {
+        "minZ": 1.06382,
+        "min_at": [
+          -3.1617,
+          3.527
+        ],
+        "parts": [
+          "Passives",
+          "J3_VBUS"
+        ],
+        "negative_pairs": {}
+      },
+      "J3+J7 over cell": {
+        "minZ": 0.89789,
+        "min_at": [
+          -0.2617,
+          5.327
+        ],
+        "parts": [
+          "J3_VBUS",
+          "Cell"
+        ],
+        "negative_pairs": {}
+      }
+    },
+    "0.04": {
+      "main→lower": {
+        "minZ": 0.0,
+        "min_at": [
+          -22.3217,
+          -16.053
+        ],
+        "parts": [
+          "Carrier",
+          "01_tray"
+        ],
+        "negative_pairs": {}
+      },
+      "lid→main": {
+        "minZ": 0.0,
+        "min_at": [
+          -2.5617,
+          13.387
+        ],
+        "parts": [
+          "Power_sleeves",
+          "J6_VBAT"
+        ],
+        "negative_pairs": {}
+      },
+      "lid→lower": {
+        "minZ": 0.0,
+        "min_at": [
+          -22.5617,
+          -19.733
+        ],
+        "parts": [
+          "02_lid",
+          "01_tray"
+        ],
+        "negative_pairs": {}
+      },
+      "J3+J7 wires/inner": {
+        "minZ": 0.00023,
+        "min_at": [
+          20.0383,
+          2.507
+        ],
+        "parts": [
+          "J3_GND",
+          "USBC_Terminals"
+        ],
+        "negative_pairs": {}
+      },
+      "inner/J3+J7 wires": {
+        "minZ": -6.44955,
+        "min_at": [
+          -9.4017,
+          0.987
+        ],
+        "parts": [
+          "Cell",
+          "J3_VBUS"
+        ],
+        "negative_pairs": {
+          "Cell/J3_GND": [
+            -6.4495,
+            6.5744
+          ],
+          "Cell/J3_VBUS": [
+            -6.4495,
+            6.3104
+          ]
+        }
+      },
+      "PCB+attached over J3+J7": {
+        "minZ": 1.05892,
+        "min_at": [
+          -3.2017,
+          3.547
+        ],
+        "parts": [
+          "Passives",
+          "J3_VBUS"
+        ],
+        "negative_pairs": {}
+      },
+      "J3+J7 over cell": {
+        "minZ": 0.89793,
+        "min_at": [
+          -0.2817,
+          6.947
+        ],
+        "parts": [
+          "J3_GND",
+          "Cell"
+        ],
+        "negative_pairs": {}
+      }
+    }
+  }
+}

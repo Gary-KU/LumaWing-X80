@@ -1,0 +1,27 @@
+﻿Comment,Designator,Footprint,LCSC Part #,Manufacturer,Manufacturer Part Number,单板采购数量,装配方式,规格,器件页,项目封装代号
+GD32F350K8U6,U1,QFN-32_L5.0-W5.0-P0.50-TL-EP3.5,C2688744,GigaDevice(兆易创新),GD32F350K8U6,1,贴装,QFN32，5×5 mm，P0.50 mm，EP33 为唯一地。Flash 64 KB，SRAM 8 KB。,https://www.lcsc.com/product-detail/C2688744.html,F350_QFN32
+LSM6DSV16XTR,U2,LGA-14_L3.0-W2.5-P0.50-BR,C5267406,ST(意法半导体),LSM6DSV16XTR,1,贴装,LGA-14，3.0×2.5 mm,https://www.lcsc.com/product-detail/C5267406.html,ST_LGA14
+TLV75530PDBVR,U3,SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR,C507268,TI(德州仪器),TLV75530PDBVR,1,贴装,3.0 V，DBV / SOT-23-5,https://www.lcsc.com/product-detail/C507268.html,SOT23_5
+AO3400A,"Q1,Q2,Q3,Q4,Q5",SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR,C20917,AOS,AO3400A,5,贴装,N 沟道，30 V，G/S/D = 1/2/3,https://www.lcsc.com/product-detail/C20917.html,SOT23
+SS24FL,"D1,D2,D3,D4",SOD-123_L2.6-W1.6-LS3.5-RD,C489144,KEXIN(科信),SS24FL,4,贴装,2 A，40 V，1脚阴极,https://www.lcsc.com/product-detail/C489144.html,SOD123FL
+100Ω,"R1,R2,R3,R4,R18",R0402,C25076,UNI-ROYAL(厚声),0402WGF1000TCE,5,贴装,100 Ω，±1%，62.5 mW,https://www.lcsc.com/product-detail/C25076.html,R0402
+100kΩ,"R5,R6,R7,R8,R11,R12,R14",R0402,C25741,UNI-ROYAL(厚声),0402WGF1003TCE,7,贴装,100 kΩ，±1%，62.5 mW,https://www.lcsc.com/product-detail/C25741.html,R0402
+10kΩ,"R9,R10,R13,R17,R19,R20,R21,R22,R23,R24",R0402,C25744,UNI-ROYAL(厚声),0402WGF1002TCE,10,贴装,10 kΩ，±1%，62.5 mW,https://www.lcsc.com/product-detail/C25744.html,R0402
+330Ω,"R15,R16",R0603,C23138,UNI-ROYAL(厚声),0603WAF3300T5E,2,贴装,330 Ω，±1%，100 mW；4.2 V 时单只约 53.5 mW,https://www.lcsc.com/product-detail/C23138.html,R0603
+22uF,C1,C0805,C29277,SAMSUNG(三星),CL21A226MPQNNNE,1,贴装,22 µF，10 V，X5R，±20%,https://www.lcsc.com/product-detail/C29277.html,C0805
+2.2uF,C2,C0603,C1607,SAMSUNG(三星),CL10A225KP8NNNC,1,贴装,2.2 µF，10 V，X5R，±10%,https://www.lcsc.com/product-detail/C1607.html,C0603
+4.7uF,"C3,C11",C0603,C1705,SAMSUNG(三星),CL10A475KP8NNNC,2,贴装,4.7 µF，10 V，X5R，±10%,https://www.lcsc.com/product-detail/C1705.html,C0603
+100nF,"C4,C7,C8,C9,C12,C13,C14",C0402,C1525,SAMSUNG(三星),CL05B104KO5NNNC,7,贴装,100 nF，16 V，X7R，±10%,https://www.lcsc.com/product-detail/C1525.html,C0402
+10nF,"C5,C10",C0402,C15195,SAMSUNG(三星),CL05B103KB5NNNC,2,贴装,10 nF，50 V，X7R，±10%,https://www.lcsc.com/product-detail/C15195.html,C0402
+1uF,C6,C0402,C52923,SAMSUNG(三星),CL05A105KA5NQNC,1,贴装,1 µF，25 V，X5R，±10%,https://www.lcsc.com/product-detail/C52923.html,C0402
+8520 有刷空心杯电机焊盘,"J1,J2,J3,J4",MOTOR_PAD,,,,0,板上焊盘,板上铜焊盘，外部线材另配,,MOTOR_PAD
+1S PLUG,J5,BAT_WIRE_2P,,,,1,另购手焊,Walkera 2P，配 1S450-30W 电池的飞机端短线，脚 1 正，脚 2 负，须核对极性与载流量,,BAT_WIRE_2P
+Serial RX,J6,RX_PAD,,,,0,板上焊盘,板上铜焊盘，外部线材另配,,RX_PAD
+SWD,J7,SWD_PAD,,,,0,板上焊盘,板上铜焊盘，外部线材另配,,SWD_PAD
+CSD25402Q3A,Q6,VSONP-8_L3.1-W3.1-P0.65-LS3.5-BL,C111356,TI(德州仪器),CSD25402Q3A,1,贴装,DNH，裸焊盘为源极,https://www.lcsc.com/product-detail/C111356.html,DNH8_EP
+MSK12C02-HB,SW1,SW-TH_MSK12C02-HB-1,C431541,SHOU HAN(首韩),MSK12C02-HB,1,贴装,侧拨，1–2 导通开机，固定片接地,https://www.lcsc.com/product-detail/C431541.html,MSK12C02_HB
+1S EXT,J8,DOCK_3P,,,,0,板上触点,机尾背面预留，1/3 负，2 正，不上锡，装机后绝缘覆盖,,DOCK_3P
+BMP280,U4,LGA-8_L2.5-W2.0-P0.65_AMP6127,C83291,Bosch(博世),BMP280,1,贴装,气压口不可封堵,https://www.lcsc.com/product-detail/C83291.html,BMP_LGA8
+POS_RX,J9,POS_1P,,,,0,裸焊盘,光流串口输入,,POS_1P
+4.7kΩ,"R25,R26,R27,R28",R0402,C25900,UNI-ROYAL(厚声),0402WGF4701TCE,4,贴装,反电动势分压下臂，4.7 kΩ，±1%，62.5 mW,https://www.lcsc.com/product-detail/C25900.html,R0402
+100pF,"C15,C16,C17,C18",C0402,C1546,FH(风华),0402CG101J500NT,4,贴装,反电动势滤波，100 pF，C0G，±5%，50 V,https://www.lcsc.com/product-detail/C1546.html,C0402

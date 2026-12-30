@@ -1,0 +1,14 @@
+~$*
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+*.gcode
+*.gcode.3mf
+*.bak
+*.log
+*.tmp
+*.env
+Objects/
+Listings/
+rebuilt/

@@ -1,0 +1,23 @@
+﻿Comment,Designator,Footprint,LCSC Part #,Manufacturer,Manufacturer Part Number,单板采购数量,装配方式,规格,器件页
+GD32F350G8U6TR,U1,GD32_QFN28,C194372,GigaDevice,GD32F350G8U6TR,1,贴装,QFN-28-EP 4×4 mm，P0.4 mm,https://www.lcsc.com/product-detail/C194372.html
+LSM6DSV16XTR,U2,ST_LGA14,C5267406,STMicroelectronics,LSM6DSV16XTR,1,贴装,LGA-14，3.0×2.5 mm,https://www.lcsc.com/product-detail/C5267406.html
+TLV75530PDBVR,U3,SOT23_5,C507268,Texas Instruments,TLV75530PDBVR,1,贴装,3.0 V，DBV / SOT-23-5,https://www.lcsc.com/product-detail/C507268.html
+AO3400A,"Q1,Q2,Q3,Q4,Q5",SOT23,C20917,Alpha & Omega Semiconductor,AO3400A,5,贴装,N 沟道，30 V，G/S/D = 1/2/3,https://www.lcsc.com/product-detail/C20917.html
+SS24FL,"D1,D2,D3,D4",SOD123FL,C489144,KEXIN,SS24FL,4,贴装,2 A，40 V，1脚阴极,https://www.lcsc.com/product-detail/C489144.html
+100R,"R1,R2,R3,R4,R18",R0402,C25076,UNI-ROYAL,0402WGF1000TCE,5,贴装,100 Ω，±1%，62.5 mW,https://www.lcsc.com/product-detail/C25076.html
+100k,"R5,R6,R7,R8,R11,R12,R14",R0402,C25741,UNI-ROYAL,0402WGF1003TCE,7,贴装,100 kΩ，±1%，62.5 mW,https://www.lcsc.com/product-detail/C25741.html
+10k,"R9,R10,R13,R17",R0402,C25744,UNI-ROYAL,0402WGF1002TCE,4,贴装,10 kΩ，±1%，62.5 mW,https://www.lcsc.com/product-detail/C25744.html
+330R,"R15,R16",R0603,C23138,UNI-ROYAL,0603WAF3300T5E,2,贴装,330 Ω，±1%，100 mW；4.2 V 时单只约 53.5 mW,https://www.lcsc.com/product-detail/C23138.html
+22uF 10V,C1,C0805,C29277,Samsung Electro-Mechanics,CL21A226MPQNNNE,1,贴装,22 µF，10 V，X5R，±20%,https://www.lcsc.com/product-detail/C29277.html
+2.2uF 10V,C2,C0603,C1607,Samsung Electro-Mechanics,CL10A225KP8NNNC,1,贴装,2.2 µF，10 V，X5R，±10%,https://www.lcsc.com/product-detail/C1607.html
+4.7uF 10V,"C3,C11",C0603,C1705,Samsung Electro-Mechanics,CL10A475KP8NNNC,2,贴装,4.7 µF，10 V，X5R，±10%,https://www.lcsc.com/product-detail/C1705.html
+100nF,"C4,C7,C8,C9",C0402,C1525,Samsung Electro-Mechanics,CL05B104KO5NNNC,4,贴装,100 nF，16 V，X7R，±10%,https://www.lcsc.com/product-detail/C1525.html
+10nF,"C5,C10",C0402,C15195,Samsung Electro-Mechanics,CL05B103KB5NNNC,2,贴装,10 nF，50 V，X7R，±10%,https://www.lcsc.com/product-detail/C15195.html
+1uF,C6,C0402,C52923,Samsung Electro-Mechanics,CL05A105KA5NQNC,1,贴装,1 µF，25 V，X5R，±10%,https://www.lcsc.com/product-detail/C52923.html
+8520 有刷空心杯电机焊盘,"J1,J2,J3,J4",MOTOR_PAD,,,,0,板上焊盘,板上铜焊盘，外部线材另配,
+1S PLUG,J5,BAT_WIRE_2P,,,,1,另购手焊,Walkera 2P，配 1S450-30W 电池的飞机端短线，脚 1 正，脚 2 负，须核对极性与载流量,
+Serial RX,J6,RX_PAD,,,,0,板上焊盘,板上铜焊盘，外部线材另配,
+SWD,J7,SWD_PAD,,,,0,板上焊盘,板上铜焊盘，外部线材另配,
+CSD25402Q3A,Q6,DNH8_EP,C111356,Texas Instruments,CSD25402Q3A,1,贴装,DNH，裸焊盘为源极,https://www.lcsc.com/product-detail/C111356.html
+MSK12C02-HB,SW1,MSK12C02_HB,C431541,SHOU HAN,MSK12C02-HB,1,贴装,侧拨，1–2 导通开机，固定片接地,https://www.lcsc.com/product-detail/C431541.html
+1S EXT,J8,DOCK_3P,,,,0,板上触点,机尾背面预留，1/3 负，2 正，不上锡，装机后绝缘覆盖,

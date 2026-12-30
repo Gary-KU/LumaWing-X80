@@ -1,0 +1,17 @@
+{
+  "checks": {
+    "sch": {
+      "references": 70,
+      "pins": 215,
+      "primitives": 182,
+      "drc": {}
+    },
+    "pcb": {
+      "references": 70,
+      "pins": 215,
+      "primitives": 435,
+      "drc": {}
+    }
+  },
+  "mismatches": []
+}

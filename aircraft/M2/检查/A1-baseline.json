@@ -1,0 +1,205 @@
+{
+  "input_file": "A1-baseline.3mf",
+  "sha256": "0b26fe616239757793a3be3effbd4525b6c3d05a64771c3450aec44635cce660",
+  "slicer": "BambuStudio 02.01.00.59",
+  "config": {
+    "printer_model": "Bambu Lab A1",
+    "nozzle_diameter": "0.4",
+    "filament_type": "PETG",
+    "filament_density": "1.27",
+    "curr_bed_type": "Textured PEI Plate",
+    "layer_height": "0.16",
+    "initial_layer_print_height": "0.2",
+    "wall_generator": "arachne",
+    "wall_loops": "3",
+    "sparse_infill_density": "15%",
+    "support_on_build_plate_only": "1",
+    "support_type": "normal(auto)",
+    "support_threshold_angle": "25",
+    "enable_support": "1",
+    "brim_type": "no_brim"
+  },
+  "time": "model printing time: 1h 31m 8s; total estimated time: 1h 37m 29s",
+  "header_g": 20.03,
+  "review": "Offline slice only. Does not certify fit or printability. Only positive motion extrusion inside labelled objects is counted for split weights.",
+  "parts_g": 17.0383,
+  "supports_g": 2.9245,
+  "items": [
+    {
+      "name": "04-Guard-01",
+      "id": 8,
+      "model_g": 2.0489,
+      "support_g": 0,
+      "layers": 47,
+      "max_z": 7.56
+    },
+    {
+      "name": "04-Guard-02",
+      "id": 12,
+      "model_g": 2.0489,
+      "support_g": 0,
+      "layers": 47,
+      "max_z": 7.56
+    },
+    {
+      "name": "04-Guard-03",
+      "id": 16,
+      "model_g": 2.0489,
+      "support_g": 0,
+      "layers": 47,
+      "max_z": 7.56
+    },
+    {
+      "name": "04-Guard-04",
+      "id": 20,
+      "model_g": 2.0489,
+      "support_g": 0,
+      "layers": 47,
+      "max_z": 7.56
+    },
+    {
+      "name": "01-Mount-01",
+      "id": 24,
+      "model_g": 1.6445,
+      "support_g": 0.3956,
+      "layers": 132,
+      "max_z": 21.16
+    },
+    {
+      "name": "01-Mount-02",
+      "id": 28,
+      "model_g": 1.6445,
+      "support_g": 0.3956,
+      "layers": 132,
+      "max_z": 21.16
+    },
+    {
+      "name": "01-Mount-03",
+      "id": 32,
+      "model_g": 1.6445,
+      "support_g": 0.3956,
+      "layers": 132,
+      "max_z": 21.16
+    },
+    {
+      "name": "01-Mount-04",
+      "id": 36,
+      "model_g": 1.6445,
+      "support_g": 0.3956,
+      "layers": 132,
+      "max_z": 21.16
+    },
+    {
+      "name": "03-Clip-long-01",
+      "id": 40,
+      "model_g": 0.0439,
+      "support_g": 0,
+      "layers": 7,
+      "max_z": 1.16
+    },
+    {
+      "name": "03-Clip-long-02",
+      "id": 44,
+      "model_g": 0.0439,
+      "support_g": 0,
+      "layers": 7,
+      "max_z": 1.16
+    },
+    {
+      "name": "03-Clip-long-03",
+      "id": 48,
+      "model_g": 0.0439,
+      "support_g": 0,
+      "layers": 7,
+      "max_z": 1.16
+    },
+    {
+      "name": "03-Clip-long-04",
+      "id": 52,
+      "model_g": 0.0439,
+      "support_g": 0,
+      "layers": 7,
+      "max_z": 1.16
+    },
+    {
+      "name": "02-Clip-short-01",
+      "id": 56,
+      "model_g": 0.0337,
+      "support_g": 0,
+      "layers": 7,
+      "max_z": 1.16
+    },
+    {
+      "name": "02-Clip-short-02",
+      "id": 60,
+      "model_g": 0.0337,
+      "support_g": 0,
+      "layers": 7,
+      "max_z": 1.16
+    },
+    {
+      "name": "02-Clip-short-03",
+      "id": 64,
+      "model_g": 0.0337,
+      "support_g": 0,
+      "layers": 7,
+      "max_z": 1.16
+    },
+    {
+      "name": "02-Clip-short-04",
+      "id": 68,
+      "model_g": 0.0337,
+      "support_g": 0,
+      "layers": 7,
+      "max_z": 1.16
+    },
+    {
+      "name": "02-Clip-short-05",
+      "id": 72,
+      "model_g": 0.0337,
+      "support_g": 0,
+      "layers": 7,
+      "max_z": 1.16
+    },
+    {
+      "name": "02-Clip-short-06",
+      "id": 76,
+      "model_g": 0.0337,
+      "support_g": 0,
+      "layers": 7,
+      "max_z": 1.16
+    },
+    {
+      "name": "02-Clip-short-07",
+      "id": 80,
+      "model_g": 0.0337,
+      "support_g": 0,
+      "layers": 7,
+      "max_z": 1.16
+    },
+    {
+      "name": "02-Clip-short-08",
+      "id": 84,
+      "model_g": 0.0337,
+      "support_g": 0,
+      "layers": 7,
+      "max_z": 1.16
+    },
+    {
+      "name": "05-Tray-M1-01",
+      "id": 88,
+      "model_g": 1.297,
+      "support_g": 1.3422,
+      "layers": 40,
+      "max_z": 6.44
+    },
+    {
+      "name": "06-Flow-16-01",
+      "id": 92,
+      "model_g": 0.5223,
+      "support_g": 0,
+      "layers": 47,
+      "max_z": 7.56
+    }
+  ]
+}
