@@ -2,7 +2,7 @@
 
 **An 80 mm brushed micro quadcopter and a single-stick wrist controller, designed around two custom PCBs and a desktop 3D printer.**
 
-[中文说明](README.zh-CN.md) · [Aircraft build guide](aircraft/README.md) · [Wrist controller](controller/B9/README.md) · [Parts and suppliers](procurement/README.md) · [Download ZIP](https://github.com/Gary-KU/LumaWing-X80/archive/refs/heads/main.zip)
+[中文说明](README.zh-CN.md) · [Illustrated assembly](#illustrated-assembly) · [Aircraft build guide](aircraft/README.md) · [Wrist controller](controller/B9/README.md) · [Parts and suppliers](procurement/README.md) · [Download ZIP](https://github.com/Gary-KU/LumaWing-X80/archive/refs/heads/main.zip)
 
 | X80 aircraft · B13 + M2 | Wrist controller · B9 |
 |:---:|:---:|
@@ -29,6 +29,66 @@ The wrist unit puts a thumb stick, three buttons, four indicators and vibration 
 | Run local diagnostics | Read the [Keil bench guide](controller/B9/Keil/README.md) before connecting a debugger. |
 
 The English guides follow the current revisions. Original drawings, supplier names, workbooks and some viewer controls remain in Chinese. In the viewers, **装配** restores the assembly, **爆炸** separates the parts and **俯视** selects the top view.
+
+## Illustrated assembly
+
+Open either sequence below to browse the drawings, or follow the linked build guide for dimensions, wiring and checks. Each image has two views. Numbered dots identify the parts and orange arrows show movement. The drawings use the project CAD models. Selected parts are hidden, separated or highlighted for clarity. Physical assembly testing is pending.
+
+**[Aircraft · B13 + M2 · 10-step guide](aircraft/README.md#3-assemble-without-propellers)**
+
+<details>
+<summary>View all 10 aircraft assembly drawings</summary>
+
+Keep the battery disconnected and propellers off during assembly. Step 7 shows reserved space for the receiver. The actual mounting method still needs to be designed and tested.
+
+[![01 · A motor beside the clamp gauge, and the three pieces for testing a short clip.](aircraft/assembly/a01.png)](aircraft/README.md#step-01)
+
+[![02 · B13 from above with the debug, receiver, flow and battery pads identified. The separate underside view shows the live contacts.](aircraft/assembly/a02.png)](aircraft/README.md#step-02)
+
+[![03 · An 8520 can above a split mount and the underside route of its two wires along one arm.](aircraft/assembly/a03.png)](aircraft/README.md#step-03)
+
+[![04 · Exploded stack above one arm and the two clip positions with the long clip nearest the center.](aircraft/assembly/a04.png)](aircraft/README.md#step-04)
+
+[![05 · SWD cable route from J7 around the tray and a close-up of the removable keeper.](aircraft/assembly/a05.png)](aircraft/README.md#step-05)
+
+[![06 · Exploded underside stack with a sensor below the orange bracket and a bottom view of the lens and trial harness.](aircraft/assembly/a06.png)](aircraft/README.md#step-06)
+
+[![07 · Purple receiver placeholder under the right edge of B13. A side view shows the unsupported outer edge.](aircraft/assembly/a07.png)](aircraft/README.md#step-07)
+
+[![08 · Clockwise lock direction viewed from above, and a separate view of the short pin entering from below.](aircraft/assembly/a08.png)](aircraft/README.md#step-08)
+
+[![09 · Two pads on the empty tray, followed by the pack held by both straps with the tail lead visible.](aircraft/assembly/a09.png)](aircraft/README.md#step-09)
+
+[![10 · Complete propeller-free assembly for bench checks, then a close-up of the unpowered blade clearance check.](aircraft/assembly/a10.png)](aircraft/README.md#step-10)
+
+</details>
+
+**[Wrist controller · B9 · 9-step guide](controller/B9/README.md#print-and-assemble)**
+
+<details>
+<summary>View all 9 controller assembly drawings</summary>
+
+Start with an unpowered dry fit. The battery, USB input, switch and motor share the same two-pin plug shape. Label both ends of each cable and check the wiring table before fitting the cell.
+
+[![01 · A USB-C fit coupon and a cap gauge with 3.0, 3.1 and 3.2 mm posts arranged from the chamfered end.](controller/B9/assembly/w01.png)](controller/B9/README.md#step-01)
+
+[![02 · The board front with switch row and debug socket, then the rear with the CC2500 module antenna overhanging.](controller/B9/assembly/w02.png)](controller/B9/README.md#step-02)
+
+[![03 · Switch, four light pipes, button plungers and caps shown above the lid and in their seated positions.](controller/B9/assembly/w03.png)](controller/B9/README.md#step-03)
+
+[![04 · J1 plug first, with an insertion arrow. A second view shows the installed joystick blocking straight withdrawal.](controller/B9/assembly/w04.png)](controller/B9/README.md#step-04)
+
+[![05 · USB-C breakout entering from the right and a top view of the lower tray with the motor cup and radio supports.](controller/B9/assembly/w05.png)](controller/B9/README.md#step-05)
+
+[![06 · Rear view of the two-pin headers in two stages, leaving the battery input free and routing USB on the PCB side of the pack.](controller/B9/assembly/w06.png)](controller/B9/README.md#step-06)
+
+[![07 · Pack in the lower tray and an exploded side view showing the order of the board, wires and cell.](controller/B9/assembly/w07.png)](controller/B9/README.md#step-07)
+
+[![08 · Exploded cover and tray with four screws below, followed by a top view of screw heads and strap slots.](controller/B9/assembly/w08.png)](controller/B9/README.md#step-08)
+
+[![09 · Finished wrist controller with joystick and indicators highlighted and a side view of the SWD and USB-C openings.](controller/B9/assembly/w09.png)](controller/B9/README.md#step-09)
+
+</details>
 
 ## Hardware at a glance
 

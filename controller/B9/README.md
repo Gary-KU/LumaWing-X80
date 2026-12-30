@@ -33,12 +33,83 @@ The radio footprint assumes a 16.6 × 20.5 mm module with eight castellations on
 
 ## Print and assemble
 
-1. Start with the [USB-C fit gauge](CAD/USBC-trial.stl) and [A63 cap gauge](CAD/A63-trial.stl). The latter tests 3.0, 3.1 and 3.2 mm posts. Load the [13-piece layout](CAD/A1-plate.3mf) or [individual STLs](CAD/A1) at 100% scale. Check the window bridges and light pipes in the slicer.
-2. Test the switch and three plungers for free travel. Fit the light pipes from inside the cover. Check that the red button springs back when pressed off-center.
-3. **Connect J1 before fixing the joystick.** The slider blocks the plug after about 0.75 mm of withdrawal. Lift the joystick first when servicing the connector.
-4. Feed the J3 lead through the USB opening before sliding in the breakout board. Route the harness between the main PCB and the battery. Use a dummy cell before bonding anything.
-5. Connect J6 and J7 with the back of the PCB exposed. The nominal motor wire path reaches 11.45 mm, so a 10 mm stock lead is too short. Allow extra length for crimping, strain relief and opening the housing.
-6. Check polarity, fit the protected cell last and close the case without pinching wires. Use four M2 × 14 screws after checking pilot holes and head clearance on a sample. Confirm access to J5 through the assembled case.
+Start with an unpowered dry fit. The battery, USB input, switch and motor share the same two-pin plug shape. Label both ends of each cable and check the wiring table before fitting the cell.
+
+These CAD views show the proposed assembly sequence. Some parts are hidden, moved apart or highlighted to show the fit. Orange arrows indicate motion. Select an image to see the full-size drawing.
+
+[01 Gauges](#step-01) · [02 Radio](#step-02) · [03 Lid](#step-03) · [04 Stick](#step-04) · [05 USB-C](#step-05) · [06 Harnesses](#step-06) · [07 Battery](#step-07) · [08 Screws](#step-08) · [09 Checks](#step-09)
+
+<a name="step-01"></a>
+
+### 01 · Check the purchased parts and print gauges
+
+[![A USB-C fit coupon and a cap gauge with 3.0, 3.1 and 3.2 mm posts arranged from the chamfered end.](assembly/w01.png)](assembly/w01.png)
+
+Check the actual joystick, buttons, switch, caps, RF board and connectors against the [STEP model](CAD/WristB9.step). Print the [USB-C gauge](CAD/USBC-trial.stl) and [A63 gauge](CAD/A63-trial.stl) first. Check the 9 × 8.8 mm USB board, cable exit and underside resistors. Test the silicone caps gently. Then load the [13-piece plate](CAD/A1-plate.3mf) or [individual STLs](CAD/A1) at 100% scale. Check bridges and print a trial plunger and light pipe before committing to the full set.
+
+<a name="step-02"></a>
+
+### 02 · Populate the board and solder the radio
+
+[![The board front with switch row and debug socket, then the rear with the CC2500 module antenna overhanging.](assembly/w02.png)](assembly/w02.png)
+
+Solder the surface-mount parts and sockets, then check the through-pins and four mounting holes. Verify pin 1, insulation and castellation spacing on the actual CC2500-A1 before soldering it directly to J4 on the back. Keep the antenna end free. Label both ends of the BAT, USB, SW and MOT harnesses. Check continuity by pin, including the switch and USB breakout. The four two-pin plugs fit each other.
+
+<a name="step-03"></a>
+
+### 03 · Assemble the controls in the lid
+
+[![Switch, four light pipes, button plungers and caps shown above the lid and in their seated positions.](assembly/w03.png)](assembly/w03.png)
+
+Feed the slide-switch plug inward from outside. Seat the switch on its shoulder, check travel and secure the retainer before adding the optional sleeve. Fit the four light pipes from inside and keep adhesive away from LEDs and sliding parts. Attach the bezel and button guard. With the cover inverted, place the three plungers and fit the A63 caps from the outside. Check return after pressing the red button off-center.
+
+<a name="step-04"></a>
+
+### 04 · Connect J1 before securing the joystick
+
+[![J1 plug first, with an insertion arrow. A second view shows the installed joystick blocking straight withdrawal.](assembly/w04.png)](assembly/w04.png)
+
+Plug the four-wire harness into J1 while the joystick is still loose. Route it through the center opening of the cradle. Center the cradle and joystick, and bond only the structural shoulders. Check full circular travel and return to center. For service, lift the joystick **before** unplugging J1. In the model the plug hits the joystick after only about 0.75 mm of withdrawal.
+
+<a name="step-05"></a>
+
+### 05 · Fit the USB-C board and vibration motor
+
+[![USB-C breakout entering from the right and a top view of the lower tray with the motor cup and radio supports.](assembly/w05.png)](assembly/w05.png)
+
+Thread the J3 lead through the right-hand window first. Slide the breakout inward horizontally, check plug access, then secure it on the two ledges. Fit the 0830 motor in the cup with adhesive beneath and insulation above. Choose a longer prewired lead. A 10 mm lead falls short of the modeled 11.45 mm path even before allowing for crimping and opening the case. Place two insulating cushions under the non-antenna section of the RF board.
+
+<a name="step-06"></a>
+
+### 06 · Connect the switch, motor and USB leads
+
+[![Rear view of the two-pin headers in two stages, leaving the battery input free and routing USB on the PCB side of the pack.](assembly/w06.png)](assembly/w06.png)
+
+Offer the PCB to the lid, keeping the rear accessible. Connect **J6 switch**, then **J7 motor** and **J3 USB input**. J6 joins VBAT to VSW and has no ground pin. Follow the [pin drawing](Wiring1440.png) and check both ends of each harness. Keep J2 empty. Route the USB lead between the PCB and battery and leave enough slack to lift the board during service.
+
+<a name="step-07"></a>
+
+### 07 · Fit the cell and connect J2 last
+
+[![Pack in the lower tray and an exploded side view showing the order of the board, wires and cell.](assembly/w07.png)](assembly/w07.png)
+
+Try a dummy cell first. Check the full 23 × 19 × 4 mm envelope including protection, seams and wire exit. Secure the protected pack in the lower tray. Keep the USB lead above it. Confirm J2 polarity, switch off and disconnect USB and the debugger before plugging in J2. Bring the two halves together slowly and parallel. Stop if a wire pulls tight or the pouch takes any pressure.
+
+<a name="step-08"></a>
+
+### 08 · Close the housing and fasten the screws
+
+[![Exploded cover and tray with four screws below, followed by a top view of screw heads and strap slots.](assembly/w08.png)](assembly/w08.png)
+
+Close the case by hand. **Do not use the screws to pull a gap shut.** Check the pilot holes on a test print. Insert four M2 × 14 screws through the lid into the lower tray. Use heads up to 3.8 mm wide and 1.6 mm tall. Tighten gently in diagonal pairs and inspect for cracking. Trial-fit the 20 mm strap in both slots. Check the actual thickness, buckle and pull-out resistance.
+
+<a name="step-09"></a>
+
+### 09 · Check the controls and side ports
+
+[![Finished wrist controller with joystick and indicators highlighted and a side view of the SWD and USB-C openings.](assembly/w09.png)](assembly/w09.png)
+
+Check joystick centering, all three buttons, switch travel, the four indicators, motor feedback and both connector openings. Inspect the unpowered assembly for pinched wires and battery marks before powered tests. Use the [bench checklist](台架验收.md) and [Keil guide](Keil/README.md). Confirm the cell permits the actual charging current and test charging off the wrist. Green indicates charger standby and can also appear with no battery. The local test firmware cannot stop or control the aircraft.
 
 ## What has been checked?
 
