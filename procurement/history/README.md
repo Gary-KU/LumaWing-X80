@@ -1,5 +1,15 @@
-# 历史采购资料
+# Procurement history
 
-按来源目录保留旧版采购 Excel、电子 BOM、封装和料号表。WristB5 根目录与 Integral 目录原来各有一份工作簿，分别保留。旧版电池、供电、射频模块、接口与充电方案可能和当前版本不同。合计时不要把历史版本或分料重复加入。
+[Current purchasing guide](../README.md) · [中文说明](README.zh-CN.md)
 
-使用当前版本请回到[采购索引](../README.md)。
+These earlier workbooks, BOMs and footprint lists preserve the purchasing record. Keep them separate from a current order. The radio, power circuit, connectors, batteries and enclosure changed between revisions.
+
+The original B5 folder contained two distinct workbooks. Both are retained alongside the later revisions.
+
+| Revision | Purchasing workbook |
+|---|---|
+| B5 | [Original](WristB5/X80-B5.xlsx) · [Integrated assembly](WristB5/Integral/X80-B5.xlsx) |
+| B6 | [Budget and specifications](WristB6/X80-B6.xlsx) |
+| B7 | [Budget and specifications](WristB7/X80-B7.xlsx) |
+| B8 | [Budget and specifications](WristB8/X80-B8.xlsx) |
+| B9 · current | [Current workbook](../../controller/B9/X80-B9.xlsx) |

@@ -1,34 +1,47 @@
-# X80 腕式遥控器 B9 · 插拔与合壳试装版
+# B9 wrist controller
 
-## 先看装配
+[Project home](../../README.md) · [中文说明](README.zh-CN.md) · [Schematic](Wrist-B9.pdf) · [PCB](PCB.png) · [JLCEDA source](X80-Wrist-B9.epro2) · [Purchasing workbook](X80-B9.xlsx)
 
-打开 Wrist-3D.html 可旋转、分解并切换充电状态。RF-layout.png 的青色虚线是模块背后的主板边缘，天线走线仅为位置示意。Overview.png 是整机总览。装配 STEP 位于 CAD/WristB9.step。A1 打印前请看打印说明.md。
+B9 is a single-stick controller for a 20 mm wrist strap. The board combines a PY32F030F28U6TR, a directly soldered CC2500-A1 radio module, a TP4054 charger and a switched vibration motor. The design includes a 70 mAh protected 1S pack. The [bench firmware](Keil/README.md) checks the local electronics only. Radio transmission, binding and aircraft control remain open work.
 
-保留 B8 双层板框、四个安装孔、接口针序和外形尺寸。上盖和底壳均有局部调整。主板主体 52 × 35 mm，局部延伸 7.50 mm，外接矩形 52 × 42.50 mm。J4 与主板重叠 14.85 mm，伸出 5.65 mm，收在原壳内。主壳 57 × 55 × 20.1 mm，含表耳跨度 67 mm。
+| Assembly | Under the cover | Exploded view |
+|:---:|:---:|:---:|
+| [![Assembled controller](Wrist.png)](Wrist.png) | [![Internal layout](Interior.png)](Interior.png) | [<img src="Exploded.png" width="235" alt="Separated case, controls, board, battery and lower tray">](Exploded.png) |
 
-## B9 变更
+## Design files
 
-先看 装配复核/装配顺序.md 和 B9-assembly.png。PCB 和壳体请配套使用 B9。
+- Open [Wrist-3D.html](Wrist-3D.html) locally after extracting the archive. Use the [STEP assembly](CAD/WristB9.step) for dimensional checks.
+- The [placement BOM](BOM.csv) lists the board side, coordinates and pad nets for 57 references. The [EDA readback](eda-check/acceptance.json) records 162 pads and zero DRC groups. See the [routing comparison](verification.json) and [copper view](copper-check.png).
+- The board outline and mounting holes match B8. B9 moves J3, J6 and J7 for connector access. Use the B9 case pair for the larger SWD opening and lower USB-C sill.
+- The [sourcing guide](../../procurement/README.md) links the workbook, price references and suppliers. Download [SMT.html](SMT.html) to explore assembly cost assumptions.
 
-- J3 左移 4 mm、下移 3 mm，给 J2 插拔让位并避开 C13、C14。J6 左移 1 mm，保留射频托筋。J7 右移 1.9 mm、上移 1 mm，给 SW3 引脚让位。板坐标从主板矩形左上角起算，向右、向下为正。
-- 更改背面 7 条走线，保留线宽和过孔。verification.json 记录 B8 和 B9 对照。异网最小铜距约 0.182 mm，五组模拟铺铜检查地网都连通。两段连续走线的折角已检查到焊盘和过孔内部，未发现直角或锐角。保留 16 处多路分支。
-- J5 窗口扩大为 11.50 × 4.45 mm，USB-C 下沿降低 0.54 mm，急停键和摇杆耳局部让位，新增电池固定胶片模型。12 根线用圆弧表示转弯，CAD/fit.json 只记录装好后的示意路径，不能直接按图裁线。
-- 已检查静态干涉、插头直拔、垂直合壳和局部工具空间。J1 必须先插再固定摇杆。未做实物、焊锡、线材回弹和打印公差验证。样机前先检查射频板和 2P 线束。
+## Wiring
 
-## 投板前先确认
+**Label both ends of every two-pin harness before installation.** J2, J3, J6 and J7 accept the same plug. Connecting the USB input to the battery port would bypass the charger. Check each wire against the [board drawings](Wiring1440.png) with power disconnected.
 
-1. 只选 CC2500-A1 板载天线版。模块在背面直焊，无排线或排针。按商家图预估 16.6 × 20.5 mm、8 个半孔，节距 2.00 mm、首尾跨距 14.00 mm 仍需样件或供应商正式图纸确认。核实一脚、半孔直径、焊盘、底部绝缘及回流曲线。若模块后焊，单独确认钢网是否关闭 J4 开口。
-2. 模型预留末端 5.20 mm 天线段和 0.45 mm 平面余量，天线到壳约 1.68 mm。该值只表示几何关系。主板延伸区有地铜，需核厂家对馈点、附近金属和净空的要求。对比裸板、合壳和手腕佩戴时各方向的丢包、延迟和距离，必要时退铜或缩短主板延伸区。
-3. J1、J2、J3、J5、J6、J7 都改为 SH 1.0 卧贴。封装按 JST 参考图，采购表 BX 系列和单头线为候选，需核实固定脚、尺寸、端子方向、线径和插拔。四个 2P 可互插，必须分色标识、断电验线，禁止将 USB 5 V 接到电池口。先插 J1 再固定摇杆，拆卸顺序相反。外设端须预装插头或端接，买裸件需要装配人员焊接。保护电池优先采购已带正确 SH 插头的版本。按接线表.md 和 Wiring1440.png 逐一复核。
-4. 86 组实体、30 项运动和空间检查及摇杆 24 方向扫掠通过。标称 J1 插头至摇杆间距 0.725 mm，C11 至摇杆托架 0.629 mm，U2 至上盖 0.686 mm，至电源开关组件 1.428 mm。样件还需核对外壳收缩、软垫压缩、线束余量、螺钉和插拔顺序。
+| Ref | Pins in board order | Connection |
+|---|---|---|
+| J1 | GND, JOY_Y, JOY_X, 3V3 | Four-pin joystick |
+| J2 | GND, VBAT | Protected 1S battery |
+| J3 | GND, VBUS | 5 V input from the USB-C breakout |
+| J4 | 3V3, GND, SI, SCLK, SO, GDO2, GDO0, CSN | Soldered CC2500-A1 module. GDO2 and GDO0 are unused. |
+| J5 | GND, NRST, SWCLK, SWDIO, 3V3 | Side-access SWD. Use pin 5 for target voltage sensing. |
+| J6 | VBAT, VSW | Slide switch. Neither wire goes to ground. |
+| J7 | VSW, VIB_N | Vibration motor. Q1 switches the negative terminal. |
 
-## 电路与固件
+The radio footprint assumes a 16.6 × 20.5 mm module with eight castellations on 2.00 mm centers. Verify the 14.00 mm span, pin 1, pad geometry and underside insulation against a physical sample. The final 5.65 mm of the module projects beyond the PCB inside the housing. Keep wires, metal and supports away from the antenna. Verify performance both on and off the wrist.
 
-- 嘉立创 EDA 专业版打开 X80-Wrist-B9.epro2。Wrist-B9.pdf 为原理图。原生回读 57 位号、162 焊盘，原理图和 PCB DRC 问题均为 0 组，针脚网络一致。296 段线和 54 个过孔，双层 GND 已重新铺铜。异网最小铜距约 0.182 mm，无盘中孔。BOM.csv 按位号记录，仅用于核对。
-- USB 供电时 TP4054 的 CHRG 强下拉点亮 D2 红灯并使 Q2 截止。充电终止后 R23 上拉使 Q2 导通，D1 绿灯亮。拔掉 USB 后两灯均无供电。D1、D2 替代升降亮灯，按键输入保留，D3 仍显示系统状态，D4 仍跟随本地急停键。充电指示不依赖主控。R1、R2 各 1 kΩ，R23 为 10 kΩ，Q2 复用 Q1 的 AO3400A 料号。
-- 绿灯只代表充电控制器待机。断电池、输入异常时不能据此判断满电。建议关机并摘下再充电。20 kΩ 对应设计充电电流约 50 mA，须在实物验证带保护电池允许的终止电压和充电电流后再接电池。详见台架验收.md。
-- Keil 沿用 B8 同引脚台架自检，本次没有重新编译和烧录。未实现发射、对频、飞控急停和失联保护，未测试接收机兼容、数据频率或佩戴通信距离。按有效容量为标称的 80% 举例，平均电流 20、30、40 mA 分别对应 2.8、1.87、1.4 小时。实际续航取决于工作占空比、低电压、瞬时压降和电芯容量，不能用自检固件代替遥控实测。
+## Print and assemble
 
-## 采购参考
+1. Start with the [USB-C fit gauge](CAD/USBC-trial.stl) and [A63 cap gauge](CAD/A63-trial.stl). The latter tests 3.0, 3.1 and 3.2 mm posts. Load the [13-piece layout](CAD/A1-plate.3mf) or [individual STLs](CAD/A1) at 100% scale. Check the window bridges and light pipes in the slicer.
+2. Test the switch and three plungers for free travel. Fit the light pipes from inside the cover. Check that the red button springs back when pressed off-center.
+3. **Connect J1 before fixing the joystick.** The slider blocks the plug after about 0.75 mm of withdrawal. Lift the joystick first when servicing the connector.
+4. Feed the J3 lead through the USB opening before sliding in the breakout board. Route the harness between the main PCB and the battery. Use a dummy cell before bonding anything.
+5. Connect J6 and J7 with the back of the PCB exposed. The nominal motor wire path reaches 11.45 mm, so a 10 mm stock lead is too short. Allow extra length for crimping, strain relief and opening the housing.
+6. Check polarity, fit the protected cell last and close the case without pinching wires. Use four M2 × 14 screws after checking pilot holes and head clearance on a sample. Confirm access to J5 through the assembled case.
 
-X80-B9.xlsx 沿用 B7 的参考价格，未再次询价。表中蓝色商家名链接到商品。6 个 SH 卧贴座候选合计约 1.05 元，5 条内线约 1.20 元，另有 0.56 元调试线。包括射频模块共 11.21 元。全表按一台备料，有报价部分整包约 51.79 元，用量分摊约 36.06 元。另有 27 项缺价，尚未计运费、贴片、装配及测试。SMT.html 供加工成本试算。未下单。
+## What has been checked?
+
+The [insertion comparison](装配复核/B9-assembly.png) shows the B8 obstructions and the revised layout. Over a modeled 3.30 mm straight withdrawal, minimum clearance is 0.67 mm at J2, 0.77 mm at J3, 0.70 mm at J6 and 0.78 mm at J7. These values exclude solder fillets, finger access, cable springback and manufacturing tolerances.
+
+See the [assembly sequence](装配复核/装配顺序.md), [print notes](打印说明.md) and [bench checklist](台架验收.md) for the original Chinese records. Hardware testing is pending. Check the actual battery's permitted charge current before connecting it. Green indicates charger standby and can also occur with the pack disconnected.

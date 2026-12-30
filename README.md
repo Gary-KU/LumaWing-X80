@@ -1,37 +1,90 @@
-# LumaWing X80 · 流翼
+# LumaWing X80
 
-一架 8520 空心杯微型四轴，配一只单摇杆腕式遥控器。飞控采用 GD32F350K8U6 和 LSM6DSV16XTR，腕控采用 PY32F030F28U6TR，机身和腕控外壳都提供拓竹 A1 打印文件。
+**An 80 mm brushed micro quadcopter and a single-stick wrist controller, designed around two custom PCBs and a desktop 3D printer.**
 
-**当前阶段为工程试装。** 飞控、腕控与外购接收机还没有完成无线联调。仓库里的 Keil 工程仅用于腕控本地台架自检，不发射控制指令。未做实机飞行、断桨恢复或客户验收。
+[中文说明](README.zh-CN.md) · [Aircraft build guide](aircraft/README.md) · [Wrist controller](controller/B9/README.md) · [Parts and suppliers](procurement/README.md) · [Download ZIP](https://github.com/Gary-KU/LumaWing-X80/archive/refs/heads/main.zip)
 
-[采购清单与商品链接](procurement/README.md) · [腕控采购 Excel](controller/B9/X80-B9.xlsx) · [飞控电子 BOM](aircraft/B13/B13-BOM.csv) · [整仓下载](https://github.com/Gary-KU/LumaWing-X80/archive/refs/heads/main.zip)
+| X80 aircraft · B13 + M2 | Wrist controller · B9 |
+|:---:|:---:|
+| [<img src="aircraft/M2/assembly.png" alt="Four brushed motors, vented propeller guards and a top-mounted 450 mAh pack" width="500">](aircraft/M2/assembly.png) | [<img src="controller/B9/Wrist.png" alt="Wrist enclosure with a thumb stick, two altitude buttons and a red stop button" width="365">](controller/B9/Wrist.png) |
+| [Exploded view](aircraft/M2/exploded.png) · [3D model](aircraft/M2/B13-M2.glb) | [Exploded view](controller/B9/Exploded.png) · [3D model](controller/B9/Wrist.glb) |
 
-## 无人机 · B13 飞控与 M2 结构
+> **Prototype status** — The hardware designs, mechanical models and sourcing records are available for inspection and bench prototyping. This repository contains no flight firmware or working radio-control link. The included controller firmware runs local diagnostics only. Its red button stops the wrist vibration motor and cannot stop the aircraft.
 
-![无人机装配与爆炸图](aircraft/M2/预览.png)
+## What makes the design compact?
 
-| 资料 | 直接打开 |
+The flight-controller PCB doubles as the airframe. Each arm carries an 8520 brushed motor in a printed split clamp. A twist-lock guard fits over the clamp and a separate pin prevents it from rotating loose. The battery sits above the PCB, leaving the center underside available for a downward-facing optical-flow module.
+
+The wrist unit puts a thumb stick, three buttons, four indicators and vibration feedback on a 20 mm strap. A CC2500-A1 module solders directly to the underside of the board. Its antenna end extends beyond the PCB but stays inside the case. A side opening gives access to the five-pin debug connector.
+
+## Pick a starting point
+
+| Goal | Files to open first |
 |---|---|
-| 嘉立创 EDA 专业版 | [B13 工程](aircraft/B13/MicroFC-X80-B13.epro2) · [原理图](aircraft/B13/B13-原理图.pdf) · [PCB 装配图](aircraft/B13/B13-正面装配.png) |
-| 物料与接线 | [立创料号和封装](aircraft/B13/B13-料号与封装.csv) · [215 脚核对](aircraft/B13/B13-215脚核对.csv) · [SH 接线图](aircraft/M2/SH-接线图.png) |
-| 装配 | [操作手册](aircraft/M2/先读我.md) · [可交互模型](aircraft/M2/B13-M2-3D.html) · [局部配合](aircraft/M2/03-装配细节.png) · [爆炸图](aircraft/M2/02-爆炸图.png) |
-| 拓竹 A1 | [配合小样](aircraft/M2/A1-FirstFit.3mf) · [试装一侧](aircraft/M2/A1-M2-OneArm.3mf) · [补打三侧](aircraft/M2/A1-M2-ThreeArms.3mf) · [一次打全套](aircraft/M2/A1-M2.3mf) |
+| Explore the assemblies | Download the ZIP, extract it and open [aircraft viewer](aircraft/M2/B13-M2-3D.html) or [wrist viewer](controller/B9/Wrist-3D.html) locally in a WebGL 2 browser. Drag to rotate, scroll to zoom and use the slider to separate parts. |
+| Review the electronics | [B13 schematic](aircraft/B13/B13-原理图.pdf) · [B9 schematic](controller/B9/Wrist-B9.pdf) · [B13 placement](aircraft/B13/B13-正面装配.png) · [B9 PCB](controller/B9/PCB.png) |
+| Edit a PCB | Import the [aircraft project](aircraft/B13/MicroFC-X80-B13.epro2) or [wrist project](controller/B9/X80-Wrist-B9.epro2) into JLCEDA Professional. The unpacked project folders are alongside each archive. |
+| Test a printed part | Start with the [four-piece aircraft fit test](aircraft/M2/A1-FirstFit.3mf) or the wrist [USB-C](controller/B9/CAD/USBC-trial.stl) and [button cap](controller/B9/CAD/A63-trial.stl) gauges. |
+| Source parts | [Supplier index](procurement/README.md) · [B13 electronic BOM](aircraft/B13/B13-BOM.csv) · [B9 purchasing workbook](controller/B9/X80-B9.xlsx) · [B9 placement BOM](controller/B9/BOM.csv) |
+| Run local diagnostics | Read the [Keil bench guide](controller/B9/Keil/README.md) before connecting a debugger. |
 
-M2 沿用 B13 板框与安装孔。带护圈外宽 143.06 mm，22 个打印件按同参数切片估算净重 14.24 g，尚未实秤。光流板和接收机是尺寸占位。先用实物核对安装、负载与线束，再考虑打整套。B13 的 Gerber 仅供试制复核，板厚 0.8 mm，保留 11 个盘中孔，投板前核对工艺。
+The English guides follow the current revisions. Original drawings, supplier names, workbooks and some viewer controls remain in Chinese. In the viewers, **装配** restores the assembly, **爆炸** separates the parts and **俯视** selects the top view.
 
-## 腕式遥控器 · B9
+## Hardware at a glance
 
-![腕控整机与爆炸图](controller/B9/preview.png)
+| | Aircraft | Wrist controller |
+|---|---|---|
+| Current revision | B13 electronics with M2 mechanics | B9 electronics and enclosure |
+| MCU | GD32F350K8U6 | PY32F030F28U6TR |
+| PCB | 74.6 × 74.6 mm envelope, two layers, 0.8 mm | 52 × 42.5 mm envelope, two layers, 1.6 mm |
+| Main peripherals | LSM6DSV16XTR IMU, BMP280 barometer, four motor back-EMF sensing channels | PSP-style joystick, up/down/stop buttons, status LEDs, 0830 vibration motor |
+| Power | Removable 1S 450 mAh pack, external charger | Protected 1S 70 mAh pack, USB-C input board and TP4054 charger |
+| Communications | Receiver input on J6, one-way optical-flow input on J9 | CC2500-A1 over SPI, radio protocol still to be implemented |
+| Mechanical reference | 80.264 mm adjacent motor spacing, 55 mm props, 143.06 mm overall guard width | 57 × 55 mm case body, 67 mm across the strap lugs |
 
-| 资料 | 直接打开 |
-|---|---|
-| 嘉立创 EDA 专业版 | [B9 工程](controller/B9/X80-Wrist-B9.epro2) · [原理图](controller/B9/Wrist-B9.pdf) · [PCB](controller/B9/PCB.png) |
-| 采购与接线 | [采购预算及验收 Excel](controller/B9/X80-B9.xlsx) · [逐位号 BOM](controller/B9/BOM.csv) · [接线表](controller/B9/接线表.md) · [SMT 估算](controller/B9/SMT.html) |
-| 装配 | [设计说明](controller/B9/README.md) · [装配顺序](controller/B9/装配复核/装配顺序.md) · [可交互模型](controller/B9/Wrist-3D.html) · [STEP](controller/B9/CAD/WristB9.step) · [打印排版](controller/B9/CAD/A1-plate.3mf) |
-| 台架 | [验收单](controller/B9/台架验收.md) · [沿用的 B8 自检源码](controller/B9/Keil) |
+Dimensions are nominal. The aircraft receiver and optical-flow board in the model represent reserved space. Their footprints, cable exits, radio compatibility and optical field of view still need hardware checks.
 
-## 使用方式
+## How the two boards would communicate
 
-下载并解压仓库后，用嘉立创 EDA 专业版导入对应的 .epro2。用桌面浏览器打开本地 HTML 可旋转、分解模型，GitHub 页面只显示源码。打印请用 STL 或 3MF，按各自说明重新切片。GLB 仅供展示。试装时断电拆桨，四个同型 2P 插头先验线再上电。
+```text
+Wrist controls → PY32 → SPI → CC2500-A1
+                                  ⋮  radio link to be implemented
+                         compatible receiver → SBUS → J6.4 on B13
+               optical-flow module UART TX ────────→ J9.1 on B13
+```
 
-参考项目为 [Excitablecell / GEARdrones](https://github.com/Excitablecell/GEARdrones)。[参考来源与许可说明](references/README.md)。
+SBUS describes the wired link between a receiver and the aircraft. Choosing an SBUS receiver alone does not establish compatibility with the CC2500 transmitter. A working system still needs a matching over-the-air protocol, binding, packet timing, loss-of-link behavior and flight-control software. No receiver brand, update rate, usable range or flight time has been demonstrated.
+
+### Keep the debug cables separate
+
+Both designs use five-pin SH-style connections. Their **pin order is reversed and the reference voltages differ**. Read the numbered pads on each board and verify continuity to the debugger.
+
+| Board | Pin 1 | Pin 2 | Pin 3 | Pin 4 | Pin 5 |
+|---|---|---|---|---|---|
+| Aircraft J7, prewired lead | 3.0 V reference | SWDIO | SWCLK | NRST | GND |
+| Wrist J5, board socket | GND | NRST | SWCLK | SWDIO | 3.3 V reference |
+
+Power each target from its own supply. Use the reference pin only with the debugger's voltage-sense input. Keep the aircraft propellers off during bench testing. See the [aircraft wiring diagram](aircraft/M2/SH-接线图.png) and [wrist wiring diagram](controller/B9/Wiring1440.png).
+
+## Printing and verification
+
+The M2 frame uses windowed guards, recessed motor wire channels and a separate keeper for the debug lead. Both the previous frame and M2 were sliced with the same Bambu Lab A1 profile, a 0.4 mm nozzle, PETG and 0.16 mm layers.
+
+| Aircraft print estimate | Previous frame | M2 |
+|---|---:|---:|
+| Printed parts, excluding supports | 17.04 g | **14.24 g** |
+| Total filament for the plate | 20.03 g | 17.42 g |
+| Estimated print time | 1 h 37 min | 1 h 43 min |
+
+The **16.4% reduction** applies to the 22 printed parts. The estimate excludes the boards, motors, propellers, battery, electronics, wires, straps and adhesives. See the [baseline](aircraft/M2/检查/A1-baseline.json) and [M2](aircraft/M2/检查/A1-M2.json) slicer reports. For manufacturing, use the STL or 3MF files in millimeters. The GLB models use meters and include illustrative parts.
+
+| Area | Evidence available | Still to verify |
+|---|---|---|
+| Electronics | [B13 design checks](aircraft/B13/B13-DRC.json), [215-pin cross-check](aircraft/B13/B13-215脚核对.csv) and [B9 readback](controller/B9/eda-check/acceptance.json) | Fabrication, solder joints, supply margins, thermal behavior and sensor data |
+| Aircraft | [348 sampled guard positions](aircraft/M2/检查/配合.json), static wire clearances and A1 toolpaths | Clamp retention, vibration, landing loads, propeller flex, thrust and all-up mass |
+| Wrist unit | [Connector insertion study](controller/B9/装配复核/B9-assembly.png) and [nominal motion checks](controller/B9/CAD/fit.json) | Actual switch travel, harness slack, cell fit, charging behavior and antenna performance on the wrist |
+| Flight | Mechanical layout and interface definitions | Firmware, radio integration, failsafes, controlled flight and motor-out recovery |
+
+## Project origins
+
+The early airframe layout drew on [Excitablecell / GEARdrones](https://github.com/Excitablecell/GEARdrones). See [source and licensing notes](references/README.md) for the upstream license and the scope of this archive.

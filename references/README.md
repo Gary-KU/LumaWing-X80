@@ -1,5 +1,7 @@
-# 参考来源
+# Design references and licensing
 
-无人机的早期构型和尺寸设计参考了 [Excitablecell / GEARdrones](https://github.com/Excitablecell/GEARdrones)。工作区保留的上游项目采用 [GNU GPL v3](GEARdrones-LICENSE.txt)。这里单独保留该许可文本，说明参考来源。
+[Project overview](../README.md) · [中文说明](README.zh-CN.md)
 
-本次归档保留 X80 的 B13 飞控、M2 结构、B9 腕控与各版采购资料。上游参考项目、器件手册、商标、商家页面的权利与许可各自独立。没有为整个仓库另行指定统一许可证。
+The early X80 airframe layout and dimensional studies drew on [Excitablecell / GEARdrones](https://github.com/Excitablecell/GEARdrones). This archive includes the [upstream GNU GPL v3 text](GEARdrones-LICENSE.txt) for attribution and reference.
+
+The current hardware snapshot contains the B13 flight controller, M2 printed structure, B9 wrist controller and related purchasing records. The maintainer has not selected a separate repository-wide license. Upstream license terms and third-party rights remain applicable to their respective materials. Supplier links identify candidate products and do not imply endorsement.
